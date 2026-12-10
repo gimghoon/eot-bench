@@ -1,0 +1,32 @@
+{
+  "harness_version": "0.1.0",
+  "span_set_id": "fece5f7c73b7",
+  "model_run_id": "gemini_live_adapter__gemini_4_live_vad_default_activity_end",
+  "dataset": {
+    "path": "livekit/eot-bench-data",
+    "split": "validation",
+    "min_silence_span": 0.1,
+    "language": "ko"
+  },
+  "language": "ko",
+  "adapter_id": "google/gemini-live/gemini-4-live_vad_default_activity_end",
+  "adapter": "eot_harness.gemini_live_adapter:GeminiLiveAdapter",
+  "streaming": true,
+  "inference_interval": 0.1,
+  "model": "gemini-4-live",
+  "chunk_ms": 40,
+  "post_audio_wait_s": 5.0,
+  "silence_duration_ms": null,
+  "score_event": "activity_end",
+  "display_name": "Gemini Live",
+  "n_rows": 7171,
+  "n_spans": 841,
+  "n_scored_turns": 377,
+  "n_event_rows": 1405,
+  "measured_on": "2026-12-09",
+  "imported_from": [
+    "ext_dev.events.jsonl",
+    "ext_test.events.jsonl"
+  ],
+  "note": "Imported from a real-time run logged by speechend tools/gemini_live_eot.py; no API call was repeated."
+}
