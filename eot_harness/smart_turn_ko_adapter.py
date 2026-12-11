@@ -23,3 +23,14 @@ class SmartTurnKoAdapter(SmartTurnAudioAdapter):
 
     def supports_language(self, lang_code: str) -> bool:
         return lang_code == "ko"
+
+
+class SmartTurnKoStep690Adapter(SmartTurnKoAdapter):
+    """Step 690 of the same run: the checkpoint the pre-registered rule picks (within 10 ms of the best
+    validation Lat@5%, the shorter Lat@10% wins). The published default (step 345) took the minimum
+    Lat@5% only; both are reported."""
+
+    display_name = "Smart Turn KO v4 step 690 (rule pick)"
+
+    def __init__(self, **kw) -> None:
+        super().__init__(audio_model_filename="smart-turn-ko-v4-step690.onnx", **kw)

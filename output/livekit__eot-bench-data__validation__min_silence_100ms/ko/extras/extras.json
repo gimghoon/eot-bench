@@ -1308,6 +1308,171 @@
         ]
       }
     },
+    "smart_turn_ko_step690_adapter__8a5ade55f2": {
+      "display_name": "Smart Turn KO v4 step 690 (rule pick)",
+      "score_mode": "score_point",
+      "score_point_s": 0.2,
+      "binary_scores": false,
+      "headline": {
+        "latency_at_2pct_cutoff": {
+          "value": 0.9015915119363395,
+          "policy": {
+            "threshold": 0.43,
+            "action_delay": 0.7,
+            "timeout": 1.5,
+            "cutoff_rate": 0.01832460732984293,
+            "mean_latency": 0.9015915119363395,
+            "timeout_rate": 0.2519893899204244
+          },
+          "ci95": [
+            0.7442838196286473,
+            1.0448275862068974
+          ],
+          "infeasible_frac": 0.0
+        },
+        "latency_at_5pct_cutoff": {
+          "value": 0.7002652519893899,
+          "policy": {
+            "threshold": 0.64,
+            "action_delay": 0.5,
+            "timeout": 1.0,
+            "cutoff_rate": 0.049738219895287955,
+            "mean_latency": 0.7002652519893899,
+            "timeout_rate": 0.4005305039787799
+          },
+          "ci95": [
+            0.5561870026525196,
+            0.7758753315649867
+          ],
+          "infeasible_frac": 0.0
+        },
+        "latency_at_10pct_cutoff": {
+          "value": 0.4864721485411141,
+          "policy": {
+            "threshold": 0.58,
+            "action_delay": 0.2,
+            "timeout": 1.0,
+            "cutoff_rate": 0.09947643979057591,
+            "mean_latency": 0.4864721485411141,
+            "timeout_rate": 0.3580901856763926
+          },
+          "ci95": [
+            0.39522546419098153,
+            0.5689721485411141
+          ],
+          "infeasible_frac": 0.0
+        },
+        "cutoff_at_300ms_latency": {
+          "value": 0.22774869109947643,
+          "policy": {
+            "threshold": 0.22,
+            "action_delay": 0.2,
+            "timeout": 1.0,
+            "cutoff_rate": 0.22774869109947643,
+            "mean_latency": 0.29973474801061006,
+            "timeout_rate": 0.12466843501326264
+          },
+          "ci95": [
+            0.17556676775070584,
+            0.3039493942925572
+          ],
+          "infeasible_frac": 0.0
+        },
+        "cutoff_at_600ms_latency": {
+          "value": 0.06806282722513089,
+          "policy": {
+            "threshold": 0.64,
+            "action_delay": 0.3,
+            "timeout": 1.0,
+            "cutoff_rate": 0.06806282722513089,
+            "mean_latency": 0.5803713527851457,
+            "timeout_rate": 0.4005305039787799
+          },
+          "ci95": [
+            0.042295008723033066,
+            0.08962926648293405
+          ],
+          "infeasible_frac": 0.0
+        }
+      },
+      "representative": {
+        "key": "latency_at_5pct_cutoff",
+        "policy": {
+          "threshold": 0.64,
+          "action_delay": 0.5,
+          "timeout": 1.0,
+          "cutoff_rate": 0.049738219895287955,
+          "mean_latency": 0.7002652519893899,
+          "timeout_rate": 0.4005305039787799
+        },
+        "p90_latency": {
+          "value": 1.0,
+          "ci95": [
+            1.0,
+            1.0
+          ],
+          "infeasible_frac": 0.0
+        },
+        "turn_cutoff_rate": {
+          "value": 0.04509283819628647,
+          "n_turns": 377,
+          "ci95": [
+            0.023872679045092837,
+            0.06631299734748011
+          ],
+          "infeasible_frac": 0.0
+        },
+        "pause_survival": [
+          {
+            "bin": "0.2-0.5s",
+            "n": 233,
+            "survival": 1.0
+          },
+          {
+            "bin": "0.5-1s",
+            "n": 131,
+            "survival": 0.9541984732824428
+          },
+          {
+            "bin": "1-2s",
+            "n": 16,
+            "survival": 0.3125
+          },
+          {
+            "bin": "2-5s",
+            "n": 2,
+            "survival": 0.0
+          }
+        ],
+        "by_tag": [
+          {
+            "tag": "connective_ending",
+            "n": 66,
+            "cutoff_rate": 0.0
+          },
+          {
+            "tag": "filler",
+            "n": 10,
+            "cutoff_rate": 0.0
+          },
+          {
+            "tag": "final_ending",
+            "n": 106,
+            "cutoff_rate": 0.09433962264150944
+          },
+          {
+            "tag": "number_spelling",
+            "n": 54,
+            "cutoff_rate": 0.09259259259259259
+          },
+          {
+            "tag": "other",
+            "n": 146,
+            "cutoff_rate": 0.0273972602739726
+          }
+        ]
+      }
+    },
     "soniox_streaming_adapter__stt_rt_preview": {
       "display_name": "Soniox",
       "score_mode": "max",
@@ -1972,6 +2137,7 @@
         "openai_realtime2_adapter__gpt_realtime_2_semantic_vad_auto": 0.20950000000000002,
         "smart_turn_audio_adapter__cb4f57229a": 0.0,
         "smart_turn_ko_adapter__aa26db7dad": 0.0,
+        "smart_turn_ko_step690_adapter__8a5ade55f2": 0.0,
         "soniox_streaming_adapter__stt_rt_preview": 0.096,
         "ultra_vad_adapter__920c72c9d9": 0.0,
         "vap_adapter__d8cef83e57": 0.028,
@@ -1985,6 +2151,7 @@
         "openai_realtime2_adapter__gpt_realtime_2_semantic_vad_auto": 0.359,
         "smart_turn_audio_adapter__cb4f57229a": 0.0015,
         "smart_turn_ko_adapter__aa26db7dad": 0.0,
+        "smart_turn_ko_step690_adapter__8a5ade55f2": 0.0,
         "soniox_streaming_adapter__stt_rt_preview": 0.182,
         "ultra_vad_adapter__920c72c9d9": 0.015,
         "vap_adapter__d8cef83e57": 0.0565,
@@ -1998,6 +2165,7 @@
         "openai_realtime2_adapter__gpt_realtime_2_semantic_vad_auto": 0.939,
         "smart_turn_audio_adapter__cb4f57229a": 0.756,
         "smart_turn_ko_adapter__aa26db7dad": 0.694,
+        "smart_turn_ko_step690_adapter__8a5ade55f2": 0.6164999999999999,
         "soniox_streaming_adapter__stt_rt_preview": 0.882,
         "ultra_vad_adapter__920c72c9d9": 0.851,
         "vap_adapter__d8cef83e57": 0.939,
@@ -2011,6 +2179,7 @@
         "openai_realtime2_adapter__gpt_realtime_2_semantic_vad_auto": 1.0,
         "smart_turn_audio_adapter__cb4f57229a": 1.0,
         "smart_turn_ko_adapter__aa26db7dad": 1.0,
+        "smart_turn_ko_step690_adapter__8a5ade55f2": 1.0,
         "soniox_streaming_adapter__stt_rt_preview": 1.0,
         "ultra_vad_adapter__920c72c9d9": 1.0,
         "vap_adapter__d8cef83e57": 1.0,
@@ -2024,6 +2193,7 @@
         "openai_realtime2_adapter__gpt_realtime_2_semantic_vad_auto": 1.0,
         "smart_turn_audio_adapter__cb4f57229a": 0.999,
         "smart_turn_ko_adapter__aa26db7dad": 1.0,
+        "smart_turn_ko_step690_adapter__8a5ade55f2": 0.998,
         "soniox_streaming_adapter__stt_rt_preview": 1.0,
         "ultra_vad_adapter__920c72c9d9": 1.0,
         "vap_adapter__d8cef83e57": 1.0,
@@ -2037,6 +2207,7 @@
         "live_kit_turn_detector_mini_adapter__86671b0895": 0.0,
         "smart_turn_audio_adapter__cb4f57229a": 0.023,
         "smart_turn_ko_adapter__aa26db7dad": 0.015,
+        "smart_turn_ko_step690_adapter__8a5ade55f2": 0.008,
         "soniox_streaming_adapter__stt_rt_preview": 0.47250000000000003,
         "ultra_vad_adapter__920c72c9d9": 0.136,
         "vap_adapter__d8cef83e57": 0.368,
@@ -2050,6 +2221,7 @@
         "live_kit_turn_detector_mini_adapter__86671b0895": 0.001,
         "openai_realtime2_adapter__gpt_realtime_2_semantic_vad_auto": 0.977,
         "smart_turn_ko_adapter__aa26db7dad": 0.4555,
+        "smart_turn_ko_step690_adapter__8a5ade55f2": 0.2785,
         "soniox_streaming_adapter__stt_rt_preview": 0.961,
         "ultra_vad_adapter__920c72c9d9": 0.7915,
         "vap_adapter__d8cef83e57": 0.9534999999999999,
@@ -2063,9 +2235,24 @@
         "live_kit_turn_detector_mini_adapter__86671b0895": 0.0,
         "openai_realtime2_adapter__gpt_realtime_2_semantic_vad_auto": 0.985,
         "smart_turn_audio_adapter__cb4f57229a": 0.5445,
+        "smart_turn_ko_step690_adapter__8a5ade55f2": 0.36,
         "soniox_streaming_adapter__stt_rt_preview": 0.921,
         "ultra_vad_adapter__920c72c9d9": 0.7825,
         "vap_adapter__d8cef83e57": 0.975,
+        "vad_baseline": 1.0
+      },
+      "smart_turn_ko_step690_adapter__8a5ade55f2": {
+        "gemini_live_adapter__gemini_4_live_vad_default_activity_end": 1.0,
+        "gradium_streaming_adapter__default": 1.0,
+        "inworld_sava_adapter__sava_1beae7c1dd0df6b0f92030644fc905eb087dc6a0": 0.3835,
+        "live_kit_turn_detector_adapter__turn_detector_v1.1": 0.0,
+        "live_kit_turn_detector_mini_adapter__86671b0895": 0.002,
+        "openai_realtime2_adapter__gpt_realtime_2_semantic_vad_auto": 0.992,
+        "smart_turn_audio_adapter__cb4f57229a": 0.7214999999999999,
+        "smart_turn_ko_adapter__aa26db7dad": 0.64,
+        "soniox_streaming_adapter__stt_rt_preview": 0.973,
+        "ultra_vad_adapter__920c72c9d9": 0.8414999999999999,
+        "vap_adapter__d8cef83e57": 0.982,
         "vad_baseline": 1.0
       },
       "soniox_streaming_adapter__stt_rt_preview": {
@@ -2077,6 +2264,7 @@
         "openai_realtime2_adapter__gpt_realtime_2_semantic_vad_auto": 0.5275,
         "smart_turn_audio_adapter__cb4f57229a": 0.039,
         "smart_turn_ko_adapter__aa26db7dad": 0.079,
+        "smart_turn_ko_step690_adapter__8a5ade55f2": 0.027,
         "ultra_vad_adapter__920c72c9d9": 0.153,
         "vap_adapter__d8cef83e57": 0.44,
         "vad_baseline": 0.9854999999999999
@@ -2090,6 +2278,7 @@
         "openai_realtime2_adapter__gpt_realtime_2_semantic_vad_auto": 0.864,
         "smart_turn_audio_adapter__cb4f57229a": 0.2085,
         "smart_turn_ko_adapter__aa26db7dad": 0.2175,
+        "smart_turn_ko_step690_adapter__8a5ade55f2": 0.1585,
         "soniox_streaming_adapter__stt_rt_preview": 0.847,
         "vap_adapter__d8cef83e57": 0.853,
         "vad_baseline": 1.0
@@ -2103,6 +2292,7 @@
         "openai_realtime2_adapter__gpt_realtime_2_semantic_vad_auto": 0.632,
         "smart_turn_audio_adapter__cb4f57229a": 0.0465,
         "smart_turn_ko_adapter__aa26db7dad": 0.025,
+        "smart_turn_ko_step690_adapter__8a5ade55f2": 0.018,
         "soniox_streaming_adapter__stt_rt_preview": 0.56,
         "ultra_vad_adapter__920c72c9d9": 0.147,
         "vad_baseline": 0.9994999999999999
@@ -2116,6 +2306,7 @@
         "openai_realtime2_adapter__gpt_realtime_2_semantic_vad_auto": 0.124,
         "smart_turn_audio_adapter__cb4f57229a": 0.0005,
         "smart_turn_ko_adapter__aa26db7dad": 0.0,
+        "smart_turn_ko_step690_adapter__8a5ade55f2": 0.0,
         "soniox_streaming_adapter__stt_rt_preview": 0.014499999999999999,
         "ultra_vad_adapter__920c72c9d9": 0.0,
         "vap_adapter__d8cef83e57": 0.0005
@@ -2130,6 +2321,7 @@
         "openai_realtime2_adapter__gpt_realtime_2_semantic_vad_auto": 0.004,
         "smart_turn_audio_adapter__cb4f57229a": 0.0,
         "smart_turn_ko_adapter__aa26db7dad": 0.0,
+        "smart_turn_ko_step690_adapter__8a5ade55f2": 0.0,
         "soniox_streaming_adapter__stt_rt_preview": 0.007,
         "ultra_vad_adapter__920c72c9d9": 0.0,
         "vap_adapter__d8cef83e57": 0.002,
@@ -2143,6 +2335,7 @@
         "openai_realtime2_adapter__gpt_realtime_2_semantic_vad_auto": 0.393,
         "smart_turn_audio_adapter__cb4f57229a": 0.0015,
         "smart_turn_ko_adapter__aa26db7dad": 0.001,
+        "smart_turn_ko_step690_adapter__8a5ade55f2": 0.0,
         "soniox_streaming_adapter__stt_rt_preview": 0.148,
         "ultra_vad_adapter__920c72c9d9": 0.0035,
         "vap_adapter__d8cef83e57": 0.061,
@@ -2156,6 +2349,7 @@
         "openai_realtime2_adapter__gpt_realtime_2_semantic_vad_auto": 0.998,
         "smart_turn_audio_adapter__cb4f57229a": 0.9105,
         "smart_turn_ko_adapter__aa26db7dad": 0.4225,
+        "smart_turn_ko_step690_adapter__8a5ade55f2": 0.2995,
         "soniox_streaming_adapter__stt_rt_preview": 0.679,
         "ultra_vad_adapter__920c72c9d9": 0.958,
         "vap_adapter__d8cef83e57": 0.994,
@@ -2169,6 +2363,7 @@
         "openai_realtime2_adapter__gpt_realtime_2_semantic_vad_auto": 1.0,
         "smart_turn_audio_adapter__cb4f57229a": 1.0,
         "smart_turn_ko_adapter__aa26db7dad": 1.0,
+        "smart_turn_ko_step690_adapter__8a5ade55f2": 1.0,
         "soniox_streaming_adapter__stt_rt_preview": 1.0,
         "ultra_vad_adapter__920c72c9d9": 1.0,
         "vap_adapter__d8cef83e57": 1.0,
@@ -2182,6 +2377,7 @@
         "openai_realtime2_adapter__gpt_realtime_2_semantic_vad_auto": 1.0,
         "smart_turn_audio_adapter__cb4f57229a": 1.0,
         "smart_turn_ko_adapter__aa26db7dad": 1.0,
+        "smart_turn_ko_step690_adapter__8a5ade55f2": 1.0,
         "soniox_streaming_adapter__stt_rt_preview": 1.0,
         "ultra_vad_adapter__920c72c9d9": 1.0,
         "vap_adapter__d8cef83e57": 1.0,
@@ -2195,6 +2391,7 @@
         "live_kit_turn_detector_mini_adapter__86671b0895": 0.0,
         "smart_turn_audio_adapter__cb4f57229a": 0.011,
         "smart_turn_ko_adapter__aa26db7dad": 0.002,
+        "smart_turn_ko_step690_adapter__8a5ade55f2": 0.001,
         "soniox_streaming_adapter__stt_rt_preview": 0.2425,
         "ultra_vad_adapter__920c72c9d9": 0.022,
         "vap_adapter__d8cef83e57": 0.22,
@@ -2208,6 +2405,7 @@
         "live_kit_turn_detector_mini_adapter__86671b0895": 0.0,
         "openai_realtime2_adapter__gpt_realtime_2_semantic_vad_auto": 0.989,
         "smart_turn_ko_adapter__aa26db7dad": 0.031,
+        "smart_turn_ko_step690_adapter__8a5ade55f2": 0.007,
         "soniox_streaming_adapter__stt_rt_preview": 0.569,
         "ultra_vad_adapter__920c72c9d9": 0.496,
         "vap_adapter__d8cef83e57": 0.9454999999999999,
@@ -2221,10 +2419,25 @@
         "live_kit_turn_detector_mini_adapter__86671b0895": 0.0,
         "openai_realtime2_adapter__gpt_realtime_2_semantic_vad_auto": 0.998,
         "smart_turn_audio_adapter__cb4f57229a": 0.969,
+        "smart_turn_ko_step690_adapter__8a5ade55f2": 0.371,
         "soniox_streaming_adapter__stt_rt_preview": 0.708,
         "ultra_vad_adapter__920c72c9d9": 0.9255,
         "vap_adapter__d8cef83e57": 0.998,
         "vad_baseline": 0.999
+      },
+      "smart_turn_ko_step690_adapter__8a5ade55f2": {
+        "gemini_live_adapter__gemini_4_live_vad_default_activity_end": 1.0,
+        "gradium_streaming_adapter__default": 1.0,
+        "inworld_sava_adapter__sava_1beae7c1dd0df6b0f92030644fc905eb087dc6a0": 0.7004999999999999,
+        "live_kit_turn_detector_adapter__turn_detector_v1.1": 0.0,
+        "live_kit_turn_detector_mini_adapter__86671b0895": 0.0,
+        "openai_realtime2_adapter__gpt_realtime_2_semantic_vad_auto": 0.999,
+        "smart_turn_audio_adapter__cb4f57229a": 0.993,
+        "smart_turn_ko_adapter__aa26db7dad": 0.629,
+        "soniox_streaming_adapter__stt_rt_preview": 0.802,
+        "ultra_vad_adapter__920c72c9d9": 0.9504999999999999,
+        "vap_adapter__d8cef83e57": 1.0,
+        "vad_baseline": 1.0
       },
       "soniox_streaming_adapter__stt_rt_preview": {
         "gemini_live_adapter__gemini_4_live_vad_default_activity_end": 0.993,
@@ -2235,6 +2448,7 @@
         "openai_realtime2_adapter__gpt_realtime_2_semantic_vad_auto": 0.7575,
         "smart_turn_audio_adapter__cb4f57229a": 0.431,
         "smart_turn_ko_adapter__aa26db7dad": 0.292,
+        "smart_turn_ko_step690_adapter__8a5ade55f2": 0.198,
         "ultra_vad_adapter__920c72c9d9": 0.433,
         "vap_adapter__d8cef83e57": 0.63,
         "vad_baseline": 0.981
@@ -2248,6 +2462,7 @@
         "openai_realtime2_adapter__gpt_realtime_2_semantic_vad_auto": 0.978,
         "smart_turn_audio_adapter__cb4f57229a": 0.504,
         "smart_turn_ko_adapter__aa26db7dad": 0.0745,
+        "smart_turn_ko_step690_adapter__8a5ade55f2": 0.0495,
         "soniox_streaming_adapter__stt_rt_preview": 0.567,
         "vap_adapter__d8cef83e57": 0.947,
         "vad_baseline": 0.9964999999999999
@@ -2261,6 +2476,7 @@
         "openai_realtime2_adapter__gpt_realtime_2_semantic_vad_auto": 0.78,
         "smart_turn_audio_adapter__cb4f57229a": 0.0545,
         "smart_turn_ko_adapter__aa26db7dad": 0.002,
+        "smart_turn_ko_step690_adapter__8a5ade55f2": 0.0,
         "soniox_streaming_adapter__stt_rt_preview": 0.37,
         "ultra_vad_adapter__920c72c9d9": 0.053000000000000005,
         "vad_baseline": 0.991
@@ -2274,6 +2490,7 @@
         "openai_realtime2_adapter__gpt_realtime_2_semantic_vad_auto": 0.083,
         "smart_turn_audio_adapter__cb4f57229a": 0.0015,
         "smart_turn_ko_adapter__aa26db7dad": 0.001,
+        "smart_turn_ko_step690_adapter__8a5ade55f2": 0.0,
         "soniox_streaming_adapter__stt_rt_preview": 0.019000000000000003,
         "ultra_vad_adapter__920c72c9d9": 0.0035,
         "vap_adapter__d8cef83e57": 0.009
@@ -2288,6 +2505,7 @@
         "openai_realtime2_adapter__gpt_realtime_2_semantic_vad_auto": 0.0,
         "smart_turn_audio_adapter__cb4f57229a": 0.0,
         "smart_turn_ko_adapter__aa26db7dad": 0.0,
+        "smart_turn_ko_step690_adapter__8a5ade55f2": 0.0,
         "soniox_streaming_adapter__stt_rt_preview": 0.0,
         "ultra_vad_adapter__920c72c9d9": 0.0,
         "vap_adapter__d8cef83e57": 0.0,
@@ -2301,6 +2519,7 @@
         "openai_realtime2_adapter__gpt_realtime_2_semantic_vad_auto": 0.44,
         "smart_turn_audio_adapter__cb4f57229a": 0.001,
         "smart_turn_ko_adapter__aa26db7dad": 0.0,
+        "smart_turn_ko_step690_adapter__8a5ade55f2": 0.0,
         "soniox_streaming_adapter__stt_rt_preview": 0.032,
         "ultra_vad_adapter__920c72c9d9": 0.0085,
         "vap_adapter__d8cef83e57": 0.049,
@@ -2314,6 +2533,7 @@
         "openai_realtime2_adapter__gpt_realtime_2_semantic_vad_auto": 1.0,
         "smart_turn_audio_adapter__cb4f57229a": 0.867,
         "smart_turn_ko_adapter__aa26db7dad": 0.177,
+        "smart_turn_ko_step690_adapter__8a5ade55f2": 0.0285,
         "soniox_streaming_adapter__stt_rt_preview": 0.938,
         "ultra_vad_adapter__920c72c9d9": 0.995,
         "vap_adapter__d8cef83e57": 0.988,
@@ -2327,6 +2547,7 @@
         "openai_realtime2_adapter__gpt_realtime_2_semantic_vad_auto": 1.0,
         "smart_turn_audio_adapter__cb4f57229a": 1.0,
         "smart_turn_ko_adapter__aa26db7dad": 1.0,
+        "smart_turn_ko_step690_adapter__8a5ade55f2": 1.0,
         "soniox_streaming_adapter__stt_rt_preview": 1.0,
         "ultra_vad_adapter__920c72c9d9": 1.0,
         "vap_adapter__d8cef83e57": 1.0,
@@ -2340,6 +2561,7 @@
         "openai_realtime2_adapter__gpt_realtime_2_semantic_vad_auto": 1.0,
         "smart_turn_audio_adapter__cb4f57229a": 1.0,
         "smart_turn_ko_adapter__aa26db7dad": 1.0,
+        "smart_turn_ko_step690_adapter__8a5ade55f2": 1.0,
         "soniox_streaming_adapter__stt_rt_preview": 1.0,
         "ultra_vad_adapter__920c72c9d9": 1.0,
         "vap_adapter__d8cef83e57": 1.0,
@@ -2353,6 +2575,7 @@
         "live_kit_turn_detector_mini_adapter__86671b0895": 0.0,
         "smart_turn_audio_adapter__cb4f57229a": 0.0,
         "smart_turn_ko_adapter__aa26db7dad": 0.0,
+        "smart_turn_ko_step690_adapter__8a5ade55f2": 0.0,
         "soniox_streaming_adapter__stt_rt_preview": 0.006,
         "ultra_vad_adapter__920c72c9d9": 0.009,
         "vap_adapter__d8cef83e57": 0.099,
@@ -2366,6 +2589,7 @@
         "live_kit_turn_detector_mini_adapter__86671b0895": 0.0,
         "openai_realtime2_adapter__gpt_realtime_2_semantic_vad_auto": 1.0,
         "smart_turn_ko_adapter__aa26db7dad": 0.006500000000000001,
+        "smart_turn_ko_step690_adapter__8a5ade55f2": 0.0,
         "soniox_streaming_adapter__stt_rt_preview": 0.735,
         "ultra_vad_adapter__920c72c9d9": 0.846,
         "vap_adapter__d8cef83e57": 0.92,
@@ -2379,9 +2603,24 @@
         "live_kit_turn_detector_mini_adapter__86671b0895": 0.0,
         "openai_realtime2_adapter__gpt_realtime_2_semantic_vad_auto": 1.0,
         "smart_turn_audio_adapter__cb4f57229a": 0.9934999999999999,
+        "smart_turn_ko_step690_adapter__8a5ade55f2": 0.045,
         "soniox_streaming_adapter__stt_rt_preview": 0.98,
         "ultra_vad_adapter__920c72c9d9": 0.995,
         "vap_adapter__d8cef83e57": 0.998,
+        "vad_baseline": 1.0
+      },
+      "smart_turn_ko_step690_adapter__8a5ade55f2": {
+        "gemini_live_adapter__gemini_4_live_vad_default_activity_end": 1.0,
+        "gradium_streaming_adapter__default": 1.0,
+        "inworld_sava_adapter__sava_1beae7c1dd0df6b0f92030644fc905eb087dc6a0": 0.9714999999999999,
+        "live_kit_turn_detector_adapter__turn_detector_v1.1": 0.0,
+        "live_kit_turn_detector_mini_adapter__86671b0895": 0.0,
+        "openai_realtime2_adapter__gpt_realtime_2_semantic_vad_auto": 1.0,
+        "smart_turn_audio_adapter__cb4f57229a": 1.0,
+        "smart_turn_ko_adapter__aa26db7dad": 0.955,
+        "soniox_streaming_adapter__stt_rt_preview": 0.995,
+        "ultra_vad_adapter__920c72c9d9": 1.0,
+        "vap_adapter__d8cef83e57": 1.0,
         "vad_baseline": 1.0
       },
       "soniox_streaming_adapter__stt_rt_preview": {
@@ -2393,6 +2632,7 @@
         "openai_realtime2_adapter__gpt_realtime_2_semantic_vad_auto": 0.994,
         "smart_turn_audio_adapter__cb4f57229a": 0.265,
         "smart_turn_ko_adapter__aa26db7dad": 0.02,
+        "smart_turn_ko_step690_adapter__8a5ade55f2": 0.005,
         "ultra_vad_adapter__920c72c9d9": 0.559,
         "vap_adapter__d8cef83e57": 0.65,
         "vad_baseline": 0.997
@@ -2406,6 +2646,7 @@
         "openai_realtime2_adapter__gpt_realtime_2_semantic_vad_auto": 0.991,
         "smart_turn_audio_adapter__cb4f57229a": 0.154,
         "smart_turn_ko_adapter__aa26db7dad": 0.005,
+        "smart_turn_ko_step690_adapter__8a5ade55f2": 0.0,
         "soniox_streaming_adapter__stt_rt_preview": 0.441,
         "vap_adapter__d8cef83e57": 0.685,
         "vad_baseline": 0.9994999999999999
@@ -2419,6 +2660,7 @@
         "openai_realtime2_adapter__gpt_realtime_2_semantic_vad_auto": 0.901,
         "smart_turn_audio_adapter__cb4f57229a": 0.08,
         "smart_turn_ko_adapter__aa26db7dad": 0.002,
+        "smart_turn_ko_step690_adapter__8a5ade55f2": 0.0,
         "soniox_streaming_adapter__stt_rt_preview": 0.35,
         "ultra_vad_adapter__920c72c9d9": 0.315,
         "vad_baseline": 0.982
@@ -2432,6 +2674,7 @@
         "openai_realtime2_adapter__gpt_realtime_2_semantic_vad_auto": 0.104,
         "smart_turn_audio_adapter__cb4f57229a": 0.0,
         "smart_turn_ko_adapter__aa26db7dad": 0.0,
+        "smart_turn_ko_step690_adapter__8a5ade55f2": 0.0,
         "soniox_streaming_adapter__stt_rt_preview": 0.003,
         "ultra_vad_adapter__920c72c9d9": 0.0005,
         "vap_adapter__d8cef83e57": 0.018
@@ -2446,6 +2689,7 @@
         "openai_realtime2_adapter__gpt_realtime_2_semantic_vad_auto": 0.5,
         "smart_turn_audio_adapter__cb4f57229a": 0.0,
         "smart_turn_ko_adapter__aa26db7dad": 0.0,
+        "smart_turn_ko_step690_adapter__8a5ade55f2": 0.0,
         "soniox_streaming_adapter__stt_rt_preview": 0.5,
         "ultra_vad_adapter__920c72c9d9": 0.0,
         "vap_adapter__d8cef83e57": 0.0,
@@ -2459,6 +2703,7 @@
         "openai_realtime2_adapter__gpt_realtime_2_semantic_vad_auto": 1.0,
         "smart_turn_audio_adapter__cb4f57229a": 0.0,
         "smart_turn_ko_adapter__aa26db7dad": 0.0,
+        "smart_turn_ko_step690_adapter__8a5ade55f2": 0.0,
         "soniox_streaming_adapter__stt_rt_preview": 1.0,
         "ultra_vad_adapter__920c72c9d9": 0.0,
         "vap_adapter__d8cef83e57": 0.0,
@@ -2472,6 +2717,7 @@
         "openai_realtime2_adapter__gpt_realtime_2_semantic_vad_auto": 1.0,
         "smart_turn_audio_adapter__cb4f57229a": 0.9924999999999999,
         "smart_turn_ko_adapter__aa26db7dad": 0.41150000000000003,
+        "smart_turn_ko_step690_adapter__8a5ade55f2": 0.6275,
         "soniox_streaming_adapter__stt_rt_preview": 1.0,
         "ultra_vad_adapter__920c72c9d9": 0.999,
         "vap_adapter__d8cef83e57": 1.0,
@@ -2485,6 +2731,7 @@
         "openai_realtime2_adapter__gpt_realtime_2_semantic_vad_auto": 1.0,
         "smart_turn_audio_adapter__cb4f57229a": 1.0,
         "smart_turn_ko_adapter__aa26db7dad": 1.0,
+        "smart_turn_ko_step690_adapter__8a5ade55f2": 1.0,
         "soniox_streaming_adapter__stt_rt_preview": 1.0,
         "ultra_vad_adapter__920c72c9d9": 1.0,
         "vap_adapter__d8cef83e57": 1.0,
@@ -2498,6 +2745,7 @@
         "openai_realtime2_adapter__gpt_realtime_2_semantic_vad_auto": 1.0,
         "smart_turn_audio_adapter__cb4f57229a": 1.0,
         "smart_turn_ko_adapter__aa26db7dad": 1.0,
+        "smart_turn_ko_step690_adapter__8a5ade55f2": 1.0,
         "soniox_streaming_adapter__stt_rt_preview": 1.0,
         "ultra_vad_adapter__920c72c9d9": 1.0,
         "vap_adapter__d8cef83e57": 1.0,
@@ -2511,6 +2759,7 @@
         "live_kit_turn_detector_mini_adapter__86671b0895": 0.0,
         "smart_turn_audio_adapter__cb4f57229a": 0.0,
         "smart_turn_ko_adapter__aa26db7dad": 0.0,
+        "smart_turn_ko_step690_adapter__8a5ade55f2": 0.0,
         "soniox_streaming_adapter__stt_rt_preview": 0.5,
         "ultra_vad_adapter__920c72c9d9": 0.0,
         "vap_adapter__d8cef83e57": 0.0,
@@ -2524,6 +2773,7 @@
         "live_kit_turn_detector_mini_adapter__86671b0895": 0.0,
         "openai_realtime2_adapter__gpt_realtime_2_semantic_vad_auto": 1.0,
         "smart_turn_ko_adapter__aa26db7dad": 0.002,
+        "smart_turn_ko_step690_adapter__8a5ade55f2": 0.002,
         "soniox_streaming_adapter__stt_rt_preview": 1.0,
         "ultra_vad_adapter__920c72c9d9": 0.729,
         "vap_adapter__d8cef83e57": 0.967,
@@ -2537,9 +2787,24 @@
         "live_kit_turn_detector_mini_adapter__86671b0895": 0.0,
         "openai_realtime2_adapter__gpt_realtime_2_semantic_vad_auto": 1.0,
         "smart_turn_audio_adapter__cb4f57229a": 0.998,
+        "smart_turn_ko_step690_adapter__8a5ade55f2": 0.7975,
         "soniox_streaming_adapter__stt_rt_preview": 1.0,
         "ultra_vad_adapter__920c72c9d9": 0.991,
         "vap_adapter__d8cef83e57": 0.998,
+        "vad_baseline": 1.0
+      },
+      "smart_turn_ko_step690_adapter__8a5ade55f2": {
+        "gemini_live_adapter__gemini_4_live_vad_default_activity_end": 1.0,
+        "gradium_streaming_adapter__default": 1.0,
+        "inworld_sava_adapter__sava_1beae7c1dd0df6b0f92030644fc905eb087dc6a0": 0.3725,
+        "live_kit_turn_detector_adapter__turn_detector_v1.1": 0.0,
+        "live_kit_turn_detector_mini_adapter__86671b0895": 0.0,
+        "openai_realtime2_adapter__gpt_realtime_2_semantic_vad_auto": 1.0,
+        "smart_turn_audio_adapter__cb4f57229a": 0.998,
+        "smart_turn_ko_adapter__aa26db7dad": 0.20249999999999999,
+        "soniox_streaming_adapter__stt_rt_preview": 1.0,
+        "ultra_vad_adapter__920c72c9d9": 0.994,
+        "vap_adapter__d8cef83e57": 1.0,
         "vad_baseline": 1.0
       },
       "soniox_streaming_adapter__stt_rt_preview": {
@@ -2551,6 +2816,7 @@
         "openai_realtime2_adapter__gpt_realtime_2_semantic_vad_auto": 0.5,
         "smart_turn_audio_adapter__cb4f57229a": 0.0,
         "smart_turn_ko_adapter__aa26db7dad": 0.0,
+        "smart_turn_ko_step690_adapter__8a5ade55f2": 0.0,
         "ultra_vad_adapter__920c72c9d9": 0.0,
         "vap_adapter__d8cef83e57": 0.0,
         "vad_baseline": 0.0
@@ -2564,6 +2830,7 @@
         "openai_realtime2_adapter__gpt_realtime_2_semantic_vad_auto": 1.0,
         "smart_turn_audio_adapter__cb4f57229a": 0.271,
         "smart_turn_ko_adapter__aa26db7dad": 0.009000000000000001,
+        "smart_turn_ko_step690_adapter__8a5ade55f2": 0.006,
         "soniox_streaming_adapter__stt_rt_preview": 1.0,
         "vap_adapter__d8cef83e57": 0.8975,
         "vad_baseline": 1.0
@@ -2577,6 +2844,7 @@
         "openai_realtime2_adapter__gpt_realtime_2_semantic_vad_auto": 1.0,
         "smart_turn_audio_adapter__cb4f57229a": 0.033,
         "smart_turn_ko_adapter__aa26db7dad": 0.002,
+        "smart_turn_ko_step690_adapter__8a5ade55f2": 0.0,
         "soniox_streaming_adapter__stt_rt_preview": 1.0,
         "ultra_vad_adapter__920c72c9d9": 0.10250000000000001,
         "vad_baseline": 1.0
@@ -2590,6 +2858,7 @@
         "openai_realtime2_adapter__gpt_realtime_2_semantic_vad_auto": 1.0,
         "smart_turn_audio_adapter__cb4f57229a": 0.0,
         "smart_turn_ko_adapter__aa26db7dad": 0.0,
+        "smart_turn_ko_step690_adapter__8a5ade55f2": 0.0,
         "soniox_streaming_adapter__stt_rt_preview": 1.0,
         "ultra_vad_adapter__920c72c9d9": 0.0,
         "vap_adapter__d8cef83e57": 0.0
@@ -2604,6 +2873,7 @@
         "openai_realtime2_adapter__gpt_realtime_2_semantic_vad_auto": 0.5,
         "smart_turn_audio_adapter__cb4f57229a": 0.0,
         "smart_turn_ko_adapter__aa26db7dad": 0.0,
+        "smart_turn_ko_step690_adapter__8a5ade55f2": 0.0,
         "soniox_streaming_adapter__stt_rt_preview": 0.386,
         "ultra_vad_adapter__920c72c9d9": 0.0,
         "vap_adapter__d8cef83e57": 0.0,
@@ -2617,6 +2887,7 @@
         "openai_realtime2_adapter__gpt_realtime_2_semantic_vad_auto": 1.0,
         "smart_turn_audio_adapter__cb4f57229a": 0.001,
         "smart_turn_ko_adapter__aa26db7dad": 0.0,
+        "smart_turn_ko_step690_adapter__8a5ade55f2": 0.0,
         "soniox_streaming_adapter__stt_rt_preview": 0.772,
         "ultra_vad_adapter__920c72c9d9": 0.0335,
         "vap_adapter__d8cef83e57": 0.0125,
@@ -2630,6 +2901,7 @@
         "openai_realtime2_adapter__gpt_realtime_2_semantic_vad_auto": 1.0,
         "smart_turn_audio_adapter__cb4f57229a": 0.876,
         "smart_turn_ko_adapter__aa26db7dad": 0.347,
+        "smart_turn_ko_step690_adapter__8a5ade55f2": 0.063,
         "soniox_streaming_adapter__stt_rt_preview": 0.7815,
         "ultra_vad_adapter__920c72c9d9": 0.992,
         "vap_adapter__d8cef83e57": 0.9934999999999999,
@@ -2643,6 +2915,7 @@
         "openai_realtime2_adapter__gpt_realtime_2_semantic_vad_auto": 1.0,
         "smart_turn_audio_adapter__cb4f57229a": 1.0,
         "smart_turn_ko_adapter__aa26db7dad": 1.0,
+        "smart_turn_ko_step690_adapter__8a5ade55f2": 1.0,
         "soniox_streaming_adapter__stt_rt_preview": 1.0,
         "ultra_vad_adapter__920c72c9d9": 1.0,
         "vap_adapter__d8cef83e57": 1.0,
@@ -2656,6 +2929,7 @@
         "openai_realtime2_adapter__gpt_realtime_2_semantic_vad_auto": 1.0,
         "smart_turn_audio_adapter__cb4f57229a": 1.0,
         "smart_turn_ko_adapter__aa26db7dad": 1.0,
+        "smart_turn_ko_step690_adapter__8a5ade55f2": 1.0,
         "soniox_streaming_adapter__stt_rt_preview": 1.0,
         "ultra_vad_adapter__920c72c9d9": 1.0,
         "vap_adapter__d8cef83e57": 1.0,
@@ -2669,6 +2943,7 @@
         "live_kit_turn_detector_mini_adapter__86671b0895": 0.0,
         "smart_turn_audio_adapter__cb4f57229a": 0.0,
         "smart_turn_ko_adapter__aa26db7dad": 0.0,
+        "smart_turn_ko_step690_adapter__8a5ade55f2": 0.0,
         "soniox_streaming_adapter__stt_rt_preview": 0.386,
         "ultra_vad_adapter__920c72c9d9": 0.0,
         "vap_adapter__d8cef83e57": 0.0,
@@ -2682,6 +2957,7 @@
         "live_kit_turn_detector_mini_adapter__86671b0895": 0.0,
         "openai_realtime2_adapter__gpt_realtime_2_semantic_vad_auto": 1.0,
         "smart_turn_ko_adapter__aa26db7dad": 0.027499999999999997,
+        "smart_turn_ko_step690_adapter__8a5ade55f2": 0.0005,
         "soniox_streaming_adapter__stt_rt_preview": 0.775,
         "ultra_vad_adapter__920c72c9d9": 0.926,
         "vap_adapter__d8cef83e57": 0.9420000000000001,
@@ -2695,9 +2971,24 @@
         "live_kit_turn_detector_mini_adapter__86671b0895": 0.0,
         "openai_realtime2_adapter__gpt_realtime_2_semantic_vad_auto": 1.0,
         "smart_turn_audio_adapter__cb4f57229a": 0.9724999999999999,
+        "smart_turn_ko_step690_adapter__8a5ade55f2": 0.064,
         "soniox_streaming_adapter__stt_rt_preview": 0.792,
         "ultra_vad_adapter__920c72c9d9": 0.989,
         "vap_adapter__d8cef83e57": 0.9984999999999999,
+        "vad_baseline": 1.0
+      },
+      "smart_turn_ko_step690_adapter__8a5ade55f2": {
+        "gemini_live_adapter__gemini_4_live_vad_default_activity_end": 1.0,
+        "gradium_streaming_adapter__default": 1.0,
+        "inworld_sava_adapter__sava_1beae7c1dd0df6b0f92030644fc905eb087dc6a0": 0.937,
+        "live_kit_turn_detector_adapter__turn_detector_v1.1": 0.0,
+        "live_kit_turn_detector_mini_adapter__86671b0895": 0.0,
+        "openai_realtime2_adapter__gpt_realtime_2_semantic_vad_auto": 1.0,
+        "smart_turn_audio_adapter__cb4f57229a": 0.9994999999999999,
+        "smart_turn_ko_adapter__aa26db7dad": 0.936,
+        "soniox_streaming_adapter__stt_rt_preview": 0.834,
+        "ultra_vad_adapter__920c72c9d9": 1.0,
+        "vap_adapter__d8cef83e57": 1.0,
         "vad_baseline": 1.0
       },
       "soniox_streaming_adapter__stt_rt_preview": {
@@ -2709,6 +3000,7 @@
         "openai_realtime2_adapter__gpt_realtime_2_semantic_vad_auto": 0.614,
         "smart_turn_audio_adapter__cb4f57229a": 0.225,
         "smart_turn_ko_adapter__aa26db7dad": 0.208,
+        "smart_turn_ko_step690_adapter__8a5ade55f2": 0.166,
         "ultra_vad_adapter__920c72c9d9": 0.228,
         "vap_adapter__d8cef83e57": 0.228,
         "vad_baseline": 0.228
@@ -2722,6 +3014,7 @@
         "openai_realtime2_adapter__gpt_realtime_2_semantic_vad_auto": 1.0,
         "smart_turn_audio_adapter__cb4f57229a": 0.074,
         "smart_turn_ko_adapter__aa26db7dad": 0.011,
+        "smart_turn_ko_step690_adapter__8a5ade55f2": 0.0,
         "soniox_streaming_adapter__stt_rt_preview": 0.772,
         "vap_adapter__d8cef83e57": 0.467,
         "vad_baseline": 0.9714999999999999
@@ -2735,6 +3028,7 @@
         "openai_realtime2_adapter__gpt_realtime_2_semantic_vad_auto": 1.0,
         "smart_turn_audio_adapter__cb4f57229a": 0.057999999999999996,
         "smart_turn_ko_adapter__aa26db7dad": 0.0015,
+        "smart_turn_ko_step690_adapter__8a5ade55f2": 0.0,
         "soniox_streaming_adapter__stt_rt_preview": 0.772,
         "ultra_vad_adapter__920c72c9d9": 0.533,
         "vad_baseline": 0.9924999999999999
@@ -2748,6 +3042,7 @@
         "openai_realtime2_adapter__gpt_realtime_2_semantic_vad_auto": 1.0,
         "smart_turn_audio_adapter__cb4f57229a": 0.0,
         "smart_turn_ko_adapter__aa26db7dad": 0.0,
+        "smart_turn_ko_step690_adapter__8a5ade55f2": 0.0,
         "soniox_streaming_adapter__stt_rt_preview": 0.772,
         "ultra_vad_adapter__920c72c9d9": 0.0285,
         "vap_adapter__d8cef83e57": 0.0075

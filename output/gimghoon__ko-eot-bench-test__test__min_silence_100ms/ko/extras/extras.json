@@ -638,6 +638,166 @@
         ]
       }
     },
+    "smart_turn_ko_step690_adapter__8a5ade55f2": {
+      "display_name": "Smart Turn KO v4 step 690 (rule pick)",
+      "score_mode": "score_point",
+      "score_point_s": 0.2,
+      "binary_scores": false,
+      "headline": {
+        "latency_at_2pct_cutoff": {
+          "value": 3.2985,
+          "policy": {
+            "threshold": 0.95,
+            "action_delay": 0.9,
+            "timeout": 3.5,
+            "cutoff_rate": 0.0163265306122449,
+            "mean_latency": 3.2985,
+            "timeout_rate": 0.9225
+          },
+          "ci95": [
+            2.23755,
+            3.5
+          ],
+          "infeasible_frac": 0.027000000000000024
+        },
+        "latency_at_5pct_cutoff": {
+          "value": 2.29175,
+          "policy": {
+            "threshold": 0.89,
+            "action_delay": 0.8,
+            "timeout": 2.5,
+            "cutoff_rate": 0.04897959183673469,
+            "mean_latency": 2.29175,
+            "timeout_rate": 0.8775
+          },
+          "ci95": [
+            1.695487500000001,
+            2.5
+          ],
+          "infeasible_frac": 0.0
+        },
+        "latency_at_10pct_cutoff": {
+          "value": 1.4535,
+          "policy": {
+            "threshold": 0.95,
+            "action_delay": 0.9,
+            "timeout": 1.5,
+            "cutoff_rate": 0.09795918367346938,
+            "mean_latency": 1.4535,
+            "timeout_rate": 0.9225
+          },
+          "ci95": [
+            1.0799624999999997,
+            1.8838375000000005
+          ],
+          "infeasible_frac": 0.0
+        },
+        "cutoff_at_300ms_latency": {
+          "value": 0.6530612244897959,
+          "policy": {
+            "threshold": 0.0,
+            "action_delay": 0.3,
+            "timeout": 1.0,
+            "cutoff_rate": 0.6530612244897959,
+            "mean_latency": 0.29999999999999993,
+            "timeout_rate": 0.0
+          },
+          "ci95": [
+            0.581009275554658,
+            0.7185243055555556
+          ],
+          "infeasible_frac": 0.0
+        },
+        "cutoff_at_600ms_latency": {
+          "value": 0.4,
+          "policy": {
+            "threshold": 0.18,
+            "action_delay": 0.4,
+            "timeout": 1.0,
+            "cutoff_rate": 0.4,
+            "mean_latency": 0.5905000000000001,
+            "timeout_rate": 0.3175
+          },
+          "ci95": [
+            0.3164543844822729,
+            0.45754716981132076
+          ],
+          "infeasible_frac": 0.0
+        }
+      },
+      "representative": {
+        "key": "latency_at_5pct_cutoff",
+        "policy": {
+          "threshold": 0.89,
+          "action_delay": 0.8,
+          "timeout": 2.5,
+          "cutoff_rate": 0.04897959183673469,
+          "mean_latency": 2.29175,
+          "timeout_rate": 0.8775
+        },
+        "p90_latency": {
+          "value": 2.5,
+          "ci95": [
+            2.5,
+            2.5
+          ],
+          "infeasible_frac": 0.0
+        },
+        "turn_cutoff_rate": {
+          "value": 0.0225,
+          "n_turns": 400,
+          "ci95": [
+            0.0075,
+            0.0375
+          ],
+          "infeasible_frac": 0.0
+        },
+        "pause_survival": [
+          {
+            "bin": "0.2-0.5s",
+            "n": 116,
+            "survival": 1.0
+          },
+          {
+            "bin": "0.5-1s",
+            "n": 75,
+            "survival": 0.9866666666666667
+          },
+          {
+            "bin": "1-2s",
+            "n": 37,
+            "survival": 0.8648648648648649
+          },
+          {
+            "bin": "2-5s",
+            "n": 17,
+            "survival": 0.6470588235294117
+          }
+        ],
+        "by_tag": [
+          {
+            "tag": "connective_ending",
+            "n": 40,
+            "cutoff_rate": 0.075
+          },
+          {
+            "tag": "filler",
+            "n": 3,
+            "cutoff_rate": 0.0
+          },
+          {
+            "tag": "final_ending",
+            "n": 74,
+            "cutoff_rate": 0.0945945945945946
+          },
+          {
+            "tag": "other",
+            "n": 128,
+            "cutoff_rate": 0.015625
+          }
+        ]
+      }
+    },
     "vad_baseline": {
       "display_name": "VAD baseline",
       "score_mode": "vad",
@@ -805,31 +965,43 @@
         "live_kit_turn_detector_mini_adapter__86671b0895": 0.1925,
         "smart_turn_audio_adapter__cb4f57229a": 0.144,
         "smart_turn_ko_adapter__aa26db7dad": 0.0135,
+        "smart_turn_ko_step690_adapter__8a5ade55f2": 0.1555,
         "vad_baseline": 0.5
       },
       "live_kit_turn_detector_mini_adapter__86671b0895": {
         "gemini_live_adapter__gemini_4_live_vad_default_activity_end": 0.8075,
         "smart_turn_audio_adapter__cb4f57229a": 0.3075,
         "smart_turn_ko_adapter__aa26db7dad": 0.112,
+        "smart_turn_ko_step690_adapter__8a5ade55f2": 0.261,
         "vad_baseline": 0.8075
       },
       "smart_turn_audio_adapter__cb4f57229a": {
         "gemini_live_adapter__gemini_4_live_vad_default_activity_end": 0.856,
         "live_kit_turn_detector_mini_adapter__86671b0895": 0.6925,
         "smart_turn_ko_adapter__aa26db7dad": 0.15000000000000002,
+        "smart_turn_ko_step690_adapter__8a5ade55f2": 0.3935,
         "vad_baseline": 0.856
       },
       "smart_turn_ko_adapter__aa26db7dad": {
         "gemini_live_adapter__gemini_4_live_vad_default_activity_end": 0.9864999999999999,
         "live_kit_turn_detector_mini_adapter__86671b0895": 0.888,
         "smart_turn_audio_adapter__cb4f57229a": 0.85,
+        "smart_turn_ko_step690_adapter__8a5ade55f2": 0.6495,
         "vad_baseline": 0.9864999999999999
+      },
+      "smart_turn_ko_step690_adapter__8a5ade55f2": {
+        "gemini_live_adapter__gemini_4_live_vad_default_activity_end": 0.8444999999999999,
+        "live_kit_turn_detector_mini_adapter__86671b0895": 0.739,
+        "smart_turn_audio_adapter__cb4f57229a": 0.6065,
+        "smart_turn_ko_adapter__aa26db7dad": 0.35050000000000003,
+        "vad_baseline": 0.8444999999999999
       },
       "vad_baseline": {
         "gemini_live_adapter__gemini_4_live_vad_default_activity_end": 0.5,
         "live_kit_turn_detector_mini_adapter__86671b0895": 0.1925,
         "smart_turn_audio_adapter__cb4f57229a": 0.144,
-        "smart_turn_ko_adapter__aa26db7dad": 0.0135
+        "smart_turn_ko_adapter__aa26db7dad": 0.0135,
+        "smart_turn_ko_step690_adapter__8a5ade55f2": 0.1555
       }
     },
     "latency_at_5pct_cutoff": {
@@ -837,31 +1009,43 @@
         "live_kit_turn_detector_mini_adapter__86671b0895": 0.0425,
         "smart_turn_audio_adapter__cb4f57229a": 0.045,
         "smart_turn_ko_adapter__aa26db7dad": 0.0,
+        "smart_turn_ko_step690_adapter__8a5ade55f2": 0.0315,
         "vad_baseline": 0.5
       },
       "live_kit_turn_detector_mini_adapter__86671b0895": {
         "gemini_live_adapter__gemini_4_live_vad_default_activity_end": 0.9575,
         "smart_turn_audio_adapter__cb4f57229a": 0.4925,
         "smart_turn_ko_adapter__aa26db7dad": 0.332,
+        "smart_turn_ko_step690_adapter__8a5ade55f2": 0.39949999999999997,
         "vad_baseline": 0.9575
       },
       "smart_turn_audio_adapter__cb4f57229a": {
         "gemini_live_adapter__gemini_4_live_vad_default_activity_end": 0.9550000000000001,
         "live_kit_turn_detector_mini_adapter__86671b0895": 0.5075,
         "smart_turn_ko_adapter__aa26db7dad": 0.2415,
+        "smart_turn_ko_step690_adapter__8a5ade55f2": 0.236,
         "vad_baseline": 0.9550000000000001
       },
       "smart_turn_ko_adapter__aa26db7dad": {
         "gemini_live_adapter__gemini_4_live_vad_default_activity_end": 1.0,
         "live_kit_turn_detector_mini_adapter__86671b0895": 0.668,
         "smart_turn_audio_adapter__cb4f57229a": 0.7585,
+        "smart_turn_ko_step690_adapter__8a5ade55f2": 0.578,
         "vad_baseline": 1.0
+      },
+      "smart_turn_ko_step690_adapter__8a5ade55f2": {
+        "gemini_live_adapter__gemini_4_live_vad_default_activity_end": 0.9685,
+        "live_kit_turn_detector_mini_adapter__86671b0895": 0.6004999999999999,
+        "smart_turn_audio_adapter__cb4f57229a": 0.764,
+        "smart_turn_ko_adapter__aa26db7dad": 0.422,
+        "vad_baseline": 0.9685
       },
       "vad_baseline": {
         "gemini_live_adapter__gemini_4_live_vad_default_activity_end": 0.5,
         "live_kit_turn_detector_mini_adapter__86671b0895": 0.0425,
         "smart_turn_audio_adapter__cb4f57229a": 0.045,
-        "smart_turn_ko_adapter__aa26db7dad": 0.0
+        "smart_turn_ko_adapter__aa26db7dad": 0.0,
+        "smart_turn_ko_step690_adapter__8a5ade55f2": 0.0315
       }
     },
     "latency_at_10pct_cutoff": {
@@ -869,31 +1053,43 @@
         "live_kit_turn_detector_mini_adapter__86671b0895": 0.095,
         "smart_turn_audio_adapter__cb4f57229a": 0.13,
         "smart_turn_ko_adapter__aa26db7dad": 0.079,
+        "smart_turn_ko_step690_adapter__8a5ade55f2": 0.0775,
         "vad_baseline": 0.5565
       },
       "live_kit_turn_detector_mini_adapter__86671b0895": {
         "gemini_live_adapter__gemini_4_live_vad_default_activity_end": 0.905,
         "smart_turn_audio_adapter__cb4f57229a": 0.5285,
         "smart_turn_ko_adapter__aa26db7dad": 0.423,
+        "smart_turn_ko_step690_adapter__8a5ade55f2": 0.3775,
         "vad_baseline": 0.994
       },
       "smart_turn_audio_adapter__cb4f57229a": {
         "gemini_live_adapter__gemini_4_live_vad_default_activity_end": 0.87,
         "live_kit_turn_detector_mini_adapter__86671b0895": 0.4715,
         "smart_turn_ko_adapter__aa26db7dad": 0.3385,
+        "smart_turn_ko_step690_adapter__8a5ade55f2": 0.23500000000000001,
         "vad_baseline": 0.9610000000000001
       },
       "smart_turn_ko_adapter__aa26db7dad": {
         "gemini_live_adapter__gemini_4_live_vad_default_activity_end": 0.921,
         "live_kit_turn_detector_mini_adapter__86671b0895": 0.577,
         "smart_turn_audio_adapter__cb4f57229a": 0.6615,
+        "smart_turn_ko_step690_adapter__8a5ade55f2": 0.415,
         "vad_baseline": 1.0
+      },
+      "smart_turn_ko_step690_adapter__8a5ade55f2": {
+        "gemini_live_adapter__gemini_4_live_vad_default_activity_end": 0.9225,
+        "live_kit_turn_detector_mini_adapter__86671b0895": 0.6224999999999999,
+        "smart_turn_audio_adapter__cb4f57229a": 0.765,
+        "smart_turn_ko_adapter__aa26db7dad": 0.585,
+        "vad_baseline": 0.9994999999999999
       },
       "vad_baseline": {
         "gemini_live_adapter__gemini_4_live_vad_default_activity_end": 0.4435,
         "live_kit_turn_detector_mini_adapter__86671b0895": 0.006,
         "smart_turn_audio_adapter__cb4f57229a": 0.039,
-        "smart_turn_ko_adapter__aa26db7dad": 0.0
+        "smart_turn_ko_adapter__aa26db7dad": 0.0,
+        "smart_turn_ko_step690_adapter__8a5ade55f2": 0.0005
       }
     },
     "cutoff_at_300ms_latency": {
@@ -901,31 +1097,43 @@
         "live_kit_turn_detector_mini_adapter__86671b0895": 0.0,
         "smart_turn_audio_adapter__cb4f57229a": 0.0,
         "smart_turn_ko_adapter__aa26db7dad": 0.0,
+        "smart_turn_ko_step690_adapter__8a5ade55f2": 0.0,
         "vad_baseline": 0.0
       },
       "live_kit_turn_detector_mini_adapter__86671b0895": {
         "gemini_live_adapter__gemini_4_live_vad_default_activity_end": 1.0,
         "smart_turn_audio_adapter__cb4f57229a": 0.8955,
         "smart_turn_ko_adapter__aa26db7dad": 0.926,
+        "smart_turn_ko_step690_adapter__8a5ade55f2": 0.9430000000000001,
         "vad_baseline": 0.9620000000000001
       },
       "smart_turn_audio_adapter__cb4f57229a": {
         "gemini_live_adapter__gemini_4_live_vad_default_activity_end": 1.0,
         "live_kit_turn_detector_mini_adapter__86671b0895": 0.10450000000000001,
         "smart_turn_ko_adapter__aa26db7dad": 0.5445,
+        "smart_turn_ko_step690_adapter__8a5ade55f2": 0.558,
         "vad_baseline": 0.575
       },
       "smart_turn_ko_adapter__aa26db7dad": {
         "gemini_live_adapter__gemini_4_live_vad_default_activity_end": 1.0,
         "live_kit_turn_detector_mini_adapter__86671b0895": 0.07400000000000001,
         "smart_turn_audio_adapter__cb4f57229a": 0.45549999999999996,
+        "smart_turn_ko_step690_adapter__8a5ade55f2": 0.525,
         "vad_baseline": 0.544
+      },
+      "smart_turn_ko_step690_adapter__8a5ade55f2": {
+        "gemini_live_adapter__gemini_4_live_vad_default_activity_end": 1.0,
+        "live_kit_turn_detector_mini_adapter__86671b0895": 0.056999999999999995,
+        "smart_turn_audio_adapter__cb4f57229a": 0.442,
+        "smart_turn_ko_adapter__aa26db7dad": 0.47500000000000003,
+        "vad_baseline": 0.5245
       },
       "vad_baseline": {
         "gemini_live_adapter__gemini_4_live_vad_default_activity_end": 1.0,
         "live_kit_turn_detector_mini_adapter__86671b0895": 0.038,
         "smart_turn_audio_adapter__cb4f57229a": 0.425,
-        "smart_turn_ko_adapter__aa26db7dad": 0.456
+        "smart_turn_ko_adapter__aa26db7dad": 0.456,
+        "smart_turn_ko_step690_adapter__8a5ade55f2": 0.4755
       }
     },
     "cutoff_at_600ms_latency": {
@@ -933,31 +1141,43 @@
         "live_kit_turn_detector_mini_adapter__86671b0895": 0.0,
         "smart_turn_audio_adapter__cb4f57229a": 0.0,
         "smart_turn_ko_adapter__aa26db7dad": 0.0,
+        "smart_turn_ko_step690_adapter__8a5ade55f2": 0.0,
         "vad_baseline": 0.0
       },
       "live_kit_turn_detector_mini_adapter__86671b0895": {
         "gemini_live_adapter__gemini_4_live_vad_default_activity_end": 1.0,
         "smart_turn_audio_adapter__cb4f57229a": 0.815,
         "smart_turn_ko_adapter__aa26db7dad": 0.7645,
+        "smart_turn_ko_step690_adapter__8a5ade55f2": 0.7975,
         "vad_baseline": 0.9575
       },
       "smart_turn_audio_adapter__cb4f57229a": {
         "gemini_live_adapter__gemini_4_live_vad_default_activity_end": 1.0,
         "live_kit_turn_detector_mini_adapter__86671b0895": 0.185,
         "smart_turn_ko_adapter__aa26db7dad": 0.445,
+        "smart_turn_ko_step690_adapter__8a5ade55f2": 0.47550000000000003,
         "vad_baseline": 0.7495
       },
       "smart_turn_ko_adapter__aa26db7dad": {
         "gemini_live_adapter__gemini_4_live_vad_default_activity_end": 1.0,
         "live_kit_turn_detector_mini_adapter__86671b0895": 0.23550000000000001,
         "smart_turn_audio_adapter__cb4f57229a": 0.5549999999999999,
+        "smart_turn_ko_step690_adapter__8a5ade55f2": 0.538,
         "vad_baseline": 0.7815
+      },
+      "smart_turn_ko_step690_adapter__8a5ade55f2": {
+        "gemini_live_adapter__gemini_4_live_vad_default_activity_end": 1.0,
+        "live_kit_turn_detector_mini_adapter__86671b0895": 0.2025,
+        "smart_turn_audio_adapter__cb4f57229a": 0.5245,
+        "smart_turn_ko_adapter__aa26db7dad": 0.46199999999999997,
+        "vad_baseline": 0.761
       },
       "vad_baseline": {
         "gemini_live_adapter__gemini_4_live_vad_default_activity_end": 1.0,
         "live_kit_turn_detector_mini_adapter__86671b0895": 0.0425,
         "smart_turn_audio_adapter__cb4f57229a": 0.2505,
-        "smart_turn_ko_adapter__aa26db7dad": 0.2185
+        "smart_turn_ko_adapter__aa26db7dad": 0.2185,
+        "smart_turn_ko_step690_adapter__8a5ade55f2": 0.239
       }
     }
   }

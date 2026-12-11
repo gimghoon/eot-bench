@@ -8,6 +8,7 @@
 | --- | --- | --- | --- | --- | --- |
 | LiveKit Turn Detector v1.1-mini | 3441 [2242, 3500] (불가 3%) | 2148 [1707, 2500] | 1482 [1111, 2000] | 64.5% [56.9%, 70.9%] | 38.8% [30.5%, 45.7%] |
 | Smart Turn KO v4 (fine-tuned) | 3260 [2183, 3372] (불가 3%) | 2170 [1652, 2428] | 1459 [1097, 1952] | 65.3% [58.0%, 71.9%] | 39.6% [31.0%, 46.1%] |
+| Smart Turn KO v4 step 690 (rule pick) | 3298 [2238, 3500] (불가 3%) | 2292 [1695, 2500] | 1454 [1080, 1884] | 65.3% [58.1%, 71.9%] | 40.0% [31.6%, 45.8%] |
 | SmartTurn v3.2 | 3325 [2330, 3500] (불가 3%) | 2356 [1701, 2500] | 1456 [1134, 1933] | 65.3% [58.0%, 71.4%] | 39.6% [31.2%, 46.4%] |
 | Gemini Live | 3500 [2500, 3500] (불가 3%) | 2500 [2000, 2500] | 1500 [1096, 2500] | - | - |
 | VAD baseline | 3500 [2500, 3500] (불가 3%) | 2500 [2000, 2500] | 1500 [1500, 2500] | 65.3% [58.1%, 72.1%] | 40.0% [32.1%, 48.0%] |
@@ -18,6 +19,7 @@
 | --- | --- | --- | --- | --- | --- |
 | LiveKit Turn Detector v1.1-mini | 0.66 | 1.0s | 2.5s | 2500 [2500, 2500] | 2.5% [1.2%, 4.0%] |
 | Smart Turn KO v4 (fine-tuned) | 0.73 | 1.0s | 2.5s | 2500 [2500, 2500] | 2.2% [1.0%, 3.8%] |
+| Smart Turn KO v4 step 690 (rule pick) | 0.89 | 0.8s | 2.5s | 2500 [2500, 2500] | 2.2% [0.8%, 3.8%] |
 | SmartTurn v3.2 | 0.99 | 0.2s | 2.5s | 2500 [2500, 2500] | 2.5% [1.0%, 4.0%] |
 | Gemini Live | 1.00 | 0.2s | 2.5s | 2500 [2500, 2500] | 1.2% [0.2%, 2.5%] |
 | VAD baseline | - | 2.5s | 2.5s | 2500 [2500, 2500] | 1.2% [0.2%, 2.5%] |
@@ -28,6 +30,7 @@
 | --- | --- | --- | --- | --- |
 | LiveKit Turn Detector v1.1-mini | 100.0% | 100.0% | 86.5% | 58.8% |
 | Smart Turn KO v4 (fine-tuned) | 100.0% | 100.0% | 83.8% | 64.7% |
+| Smart Turn KO v4 step 690 (rule pick) | 100.0% | 98.7% | 86.5% | 64.7% |
 | SmartTurn v3.2 | 98.3% | 97.3% | 97.3% | 64.7% |
 | Gemini Live | 100.0% | 100.0% | 100.0% | 64.7% |
 | VAD baseline | 100.0% | 100.0% | 100.0% | 64.7% |
@@ -38,6 +41,7 @@
 | --- | --- | --- | --- | --- |
 | LiveKit Turn Detector v1.1-mini | 2.5% | 0.0% | 10.8% | 2.3% |
 | Smart Turn KO v4 (fine-tuned) | 5.0% | 0.0% | 10.8% | 1.6% |
+| Smart Turn KO v4 step 690 (rule pick) | 7.5% | 0.0% | 9.5% | 1.6% |
 | SmartTurn v3.2 | 5.0% | 0.0% | 8.1% | 2.3% |
 | Gemini Live | 2.5% | 0.0% | 4.1% | 1.6% |
 | VAD baseline | 2.5% | 0.0% | 4.1% | 1.6% |
@@ -56,10 +60,11 @@
 
 95% 이상 또는 5% 이하가 아니면 차이가 불확실하다.
 
-| | LiveKit Turn Detector v1.1-mini | Smart Turn KO v4 (fine-tuned) | SmartTurn v3.2 | Gemini Live | VAD baseline |
-| --- | --- | --- | --- | --- | --- |
-| LiveKit Turn Detector v1.1-mini |  | 33% | 49% | 96% | 96% |
-| Smart Turn KO v4 (fine-tuned) | 67% |  | 76% | 100% | 100% |
-| SmartTurn v3.2 | 51% | 24% |  | 96% | 96% |
-| Gemini Live | 4% | 0% | 4% |  | 50% |
-| VAD baseline | 4% | 0% | 4% | 50% |  |
+| | LiveKit Turn Detector v1.1-mini | Smart Turn KO v4 (fine-tuned) | Smart Turn KO v4 step 690 (rule pick) | SmartTurn v3.2 | Gemini Live | VAD baseline |
+| --- | --- | --- | --- | --- | --- | --- |
+| LiveKit Turn Detector v1.1-mini |  | 33% | 40% | 49% | 96% | 96% |
+| Smart Turn KO v4 (fine-tuned) | 67% |  | 58% | 76% | 100% | 100% |
+| Smart Turn KO v4 step 690 (rule pick) | 60% | 42% |  | 76% | 97% | 97% |
+| SmartTurn v3.2 | 51% | 24% | 24% |  | 96% | 96% |
+| Gemini Live | 4% | 0% | 3% | 4% |  | 50% |
+| VAD baseline | 4% | 0% | 3% | 4% | 50% |  |
