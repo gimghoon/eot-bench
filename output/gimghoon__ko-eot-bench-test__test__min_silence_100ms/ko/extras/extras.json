@@ -1,0 +1,964 @@
+{
+  "span_set_dir": "output/gimghoon__ko-eot-bench-test__test__min_silence_100ms/ko",
+  "n_turns": 400,
+  "n_hold_spans": 245,
+  "n_eot_spans": 400,
+  "n_boot": 1000,
+  "seed": 0,
+  "bootstrap_unit": "turn (id)",
+  "selection_tie_breaks": "metrics.get_pareto_operating_points",
+  "models": {
+    "gemini_live_adapter__gemini_4_live_vad_default_activity_end": {
+      "display_name": "Gemini Live",
+      "score_mode": "max",
+      "score_point_s": null,
+      "binary_scores": true,
+      "headline": {
+        "latency_at_2pct_cutoff": {
+          "value": 3.5,
+          "policy": {
+            "threshold": 1.0,
+            "action_delay": 0.2,
+            "timeout": 3.5,
+            "cutoff_rate": 0.00816326530612245,
+            "mean_latency": 3.5,
+            "timeout_rate": 1.0
+          },
+          "ci95": [
+            2.5,
+            3.5
+          ],
+          "infeasible_frac": 0.027000000000000024
+        },
+        "latency_at_5pct_cutoff": {
+          "value": 2.5,
+          "policy": {
+            "threshold": 1.0,
+            "action_delay": 0.2,
+            "timeout": 2.5,
+            "cutoff_rate": 0.024489795918367346,
+            "mean_latency": 2.5,
+            "timeout_rate": 1.0
+          },
+          "ci95": [
+            2.0,
+            2.5
+          ],
+          "infeasible_frac": 0.0
+        },
+        "latency_at_10pct_cutoff": {
+          "value": 1.5,
+          "policy": {
+            "threshold": 1.0,
+            "action_delay": 0.2,
+            "timeout": 1.5,
+            "cutoff_rate": 0.09387755102040816,
+            "mean_latency": 1.5,
+            "timeout_rate": 1.0
+          },
+          "ci95": [
+            1.0961783723125,
+            2.5
+          ],
+          "infeasible_frac": 0.0
+        },
+        "cutoff_at_300ms_latency": {
+          "value": null,
+          "policy": null,
+          "ci95": null,
+          "infeasible_frac": 1.0
+        },
+        "cutoff_at_600ms_latency": {
+          "value": null,
+          "policy": null,
+          "ci95": null,
+          "infeasible_frac": 1.0
+        }
+      },
+      "representative": {
+        "key": "latency_at_5pct_cutoff",
+        "policy": {
+          "threshold": 1.0,
+          "action_delay": 0.2,
+          "timeout": 2.5,
+          "cutoff_rate": 0.024489795918367346,
+          "mean_latency": 2.5,
+          "timeout_rate": 1.0
+        },
+        "p90_latency": {
+          "value": 2.5,
+          "ci95": [
+            2.5,
+            2.5
+          ],
+          "infeasible_frac": 0.0
+        },
+        "turn_cutoff_rate": {
+          "value": 0.0125,
+          "n_turns": 400,
+          "ci95": [
+            0.0025,
+            0.025
+          ],
+          "infeasible_frac": 0.0
+        },
+        "pause_survival": [
+          {
+            "bin": "0.2-0.5s",
+            "n": 116,
+            "survival": 1.0
+          },
+          {
+            "bin": "0.5-1s",
+            "n": 75,
+            "survival": 1.0
+          },
+          {
+            "bin": "1-2s",
+            "n": 37,
+            "survival": 1.0
+          },
+          {
+            "bin": "2-5s",
+            "n": 17,
+            "survival": 0.6470588235294117
+          }
+        ],
+        "by_tag": [
+          {
+            "tag": "connective_ending",
+            "n": 40,
+            "cutoff_rate": 0.025
+          },
+          {
+            "tag": "filler",
+            "n": 3,
+            "cutoff_rate": 0.0
+          },
+          {
+            "tag": "final_ending",
+            "n": 74,
+            "cutoff_rate": 0.04054054054054054
+          },
+          {
+            "tag": "other",
+            "n": 128,
+            "cutoff_rate": 0.015625
+          }
+        ]
+      },
+      "binary_behavior": {
+        "hold_cutoff_rate": 0.15510204081632653,
+        "eot_response_rate": 0.9325,
+        "eot_no_response_rate": 0.0675,
+        "eot_mean_latency_responded": 0.9482267104557642,
+        "eot_p90_latency_responded": 1.3,
+        "eot_tail_median_s": 2.259969,
+        "n_hold": 245,
+        "n_eot": 400
+      }
+    },
+    "live_kit_turn_detector_mini_adapter__86671b0895": {
+      "display_name": "LiveKit Turn Detector v1.1-mini",
+      "score_mode": "score_point",
+      "score_point_s": 0.2,
+      "binary_scores": false,
+      "headline": {
+        "latency_at_2pct_cutoff": {
+          "value": 3.4414999999999996,
+          "policy": {
+            "threshold": 0.87,
+            "action_delay": 0.9,
+            "timeout": 3.5,
+            "cutoff_rate": 0.0163265306122449,
+            "mean_latency": 3.4414999999999996,
+            "timeout_rate": 0.9775
+          },
+          "ci95": [
+            2.242375,
+            3.5
+          ],
+          "infeasible_frac": 0.027000000000000024
+        },
+        "latency_at_5pct_cutoff": {
+          "value": 2.1475,
+          "policy": {
+            "threshold": 0.66,
+            "action_delay": 1.0,
+            "timeout": 2.5,
+            "cutoff_rate": 0.04897959183673469,
+            "mean_latency": 2.1475,
+            "timeout_rate": 0.765
+          },
+          "ci95": [
+            1.7073875,
+            2.5
+          ],
+          "infeasible_frac": 0.0
+        },
+        "latency_at_10pct_cutoff": {
+          "value": 1.482,
+          "policy": {
+            "threshold": 0.86,
+            "action_delay": 0.9,
+            "timeout": 1.5,
+            "cutoff_rate": 0.09795918367346938,
+            "mean_latency": 1.482,
+            "timeout_rate": 0.97
+          },
+          "ci95": [
+            1.1111875,
+            2.0
+          ],
+          "infeasible_frac": 0.0
+        },
+        "cutoff_at_300ms_latency": {
+          "value": 0.6448979591836734,
+          "policy": {
+            "threshold": 0.07,
+            "action_delay": 0.3,
+            "timeout": 1.5,
+            "cutoff_rate": 0.6448979591836734,
+            "mean_latency": 0.29999999999999993,
+            "timeout_rate": 0.0
+          },
+          "ci95": [
+            0.5687117713776482,
+            0.7089244558258643
+          ],
+          "infeasible_frac": 0.0
+        },
+        "cutoff_at_600ms_latency": {
+          "value": 0.3877551020408163,
+          "policy": {
+            "threshold": 0.36,
+            "action_delay": 0.4,
+            "timeout": 1.0,
+            "cutoff_rate": 0.3877551020408163,
+            "mean_latency": 0.5860000000000001,
+            "timeout_rate": 0.31000000000000005
+          },
+          "ci95": [
+            0.3054360906431666,
+            0.4574913108242304
+          ],
+          "infeasible_frac": 0.0
+        }
+      },
+      "representative": {
+        "key": "latency_at_5pct_cutoff",
+        "policy": {
+          "threshold": 0.66,
+          "action_delay": 1.0,
+          "timeout": 2.5,
+          "cutoff_rate": 0.04897959183673469,
+          "mean_latency": 2.1475,
+          "timeout_rate": 0.765
+        },
+        "p90_latency": {
+          "value": 2.5,
+          "ci95": [
+            2.5,
+            2.5
+          ],
+          "infeasible_frac": 0.0
+        },
+        "turn_cutoff_rate": {
+          "value": 0.025,
+          "n_turns": 400,
+          "ci95": [
+            0.012437500000000004,
+            0.040062499999999945
+          ],
+          "infeasible_frac": 0.0
+        },
+        "pause_survival": [
+          {
+            "bin": "0.2-0.5s",
+            "n": 116,
+            "survival": 1.0
+          },
+          {
+            "bin": "0.5-1s",
+            "n": 75,
+            "survival": 1.0
+          },
+          {
+            "bin": "1-2s",
+            "n": 37,
+            "survival": 0.8648648648648649
+          },
+          {
+            "bin": "2-5s",
+            "n": 17,
+            "survival": 0.5882352941176471
+          }
+        ],
+        "by_tag": [
+          {
+            "tag": "connective_ending",
+            "n": 40,
+            "cutoff_rate": 0.025
+          },
+          {
+            "tag": "filler",
+            "n": 3,
+            "cutoff_rate": 0.0
+          },
+          {
+            "tag": "final_ending",
+            "n": 74,
+            "cutoff_rate": 0.10810810810810811
+          },
+          {
+            "tag": "other",
+            "n": 128,
+            "cutoff_rate": 0.0234375
+          }
+        ]
+      }
+    },
+    "smart_turn_audio_adapter__cb4f57229a": {
+      "display_name": "SmartTurn v3.2",
+      "score_mode": "score_point",
+      "score_point_s": 0.2,
+      "binary_scores": false,
+      "headline": {
+        "latency_at_2pct_cutoff": {
+          "value": 3.325,
+          "policy": {
+            "threshold": 0.99,
+            "action_delay": 0.7,
+            "timeout": 3.5,
+            "cutoff_rate": 0.0163265306122449,
+            "mean_latency": 3.325,
+            "timeout_rate": 0.9375
+          },
+          "ci95": [
+            2.3296500000000004,
+            3.5
+          ],
+          "infeasible_frac": 0.027000000000000024
+        },
+        "latency_at_5pct_cutoff": {
+          "value": 2.35625,
+          "policy": {
+            "threshold": 0.99,
+            "action_delay": 0.2,
+            "timeout": 2.5,
+            "cutoff_rate": 0.044897959183673466,
+            "mean_latency": 2.35625,
+            "timeout_rate": 0.9375
+          },
+          "ci95": [
+            1.7005749999999997,
+            2.5
+          ],
+          "infeasible_frac": 0.0
+        },
+        "latency_at_10pct_cutoff": {
+          "value": 1.45625,
+          "policy": {
+            "threshold": 0.99,
+            "action_delay": 0.8,
+            "timeout": 1.5,
+            "cutoff_rate": 0.09795918367346938,
+            "mean_latency": 1.45625,
+            "timeout_rate": 0.9375
+          },
+          "ci95": [
+            1.1342062499999999,
+            1.9325375000000002
+          ],
+          "infeasible_frac": 0.0
+        },
+        "cutoff_at_300ms_latency": {
+          "value": 0.6530612244897959,
+          "policy": {
+            "threshold": 0.0,
+            "action_delay": 0.3,
+            "timeout": 1.0,
+            "cutoff_rate": 0.6530612244897959,
+            "mean_latency": 0.29999999999999993,
+            "timeout_rate": 0.0
+          },
+          "ci95": [
+            0.5802868360350112,
+            0.7143165024630542
+          ],
+          "infeasible_frac": 0.0
+        },
+        "cutoff_at_600ms_latency": {
+          "value": 0.39591836734693875,
+          "policy": {
+            "threshold": 0.13,
+            "action_delay": 0.4,
+            "timeout": 1.0,
+            "cutoff_rate": 0.39591836734693875,
+            "mean_latency": 0.5950000000000001,
+            "timeout_rate": 0.32499999999999996
+          },
+          "ci95": [
+            0.31220070942950046,
+            0.46445692084365126
+          ],
+          "infeasible_frac": 0.0
+        }
+      },
+      "representative": {
+        "key": "latency_at_5pct_cutoff",
+        "policy": {
+          "threshold": 0.99,
+          "action_delay": 0.2,
+          "timeout": 2.5,
+          "cutoff_rate": 0.044897959183673466,
+          "mean_latency": 2.35625,
+          "timeout_rate": 0.9375
+        },
+        "p90_latency": {
+          "value": 2.5,
+          "ci95": [
+            2.5,
+            2.5
+          ],
+          "infeasible_frac": 0.0
+        },
+        "turn_cutoff_rate": {
+          "value": 0.025,
+          "n_turns": 400,
+          "ci95": [
+            0.01,
+            0.04
+          ],
+          "infeasible_frac": 0.0
+        },
+        "pause_survival": [
+          {
+            "bin": "0.2-0.5s",
+            "n": 116,
+            "survival": 0.9827586206896551
+          },
+          {
+            "bin": "0.5-1s",
+            "n": 75,
+            "survival": 0.9733333333333334
+          },
+          {
+            "bin": "1-2s",
+            "n": 37,
+            "survival": 0.972972972972973
+          },
+          {
+            "bin": "2-5s",
+            "n": 17,
+            "survival": 0.6470588235294117
+          }
+        ],
+        "by_tag": [
+          {
+            "tag": "connective_ending",
+            "n": 40,
+            "cutoff_rate": 0.05
+          },
+          {
+            "tag": "filler",
+            "n": 3,
+            "cutoff_rate": 0.0
+          },
+          {
+            "tag": "final_ending",
+            "n": 74,
+            "cutoff_rate": 0.08108108108108109
+          },
+          {
+            "tag": "other",
+            "n": 128,
+            "cutoff_rate": 0.0234375
+          }
+        ]
+      }
+    },
+    "smart_turn_ko_adapter__aa26db7dad": {
+      "display_name": "Smart Turn KO v4 (fine-tuned)",
+      "score_mode": "score_point",
+      "score_point_s": 0.2,
+      "binary_scores": false,
+      "headline": {
+        "latency_at_2pct_cutoff": {
+          "value": 3.2595,
+          "policy": {
+            "threshold": 0.94,
+            "action_delay": 0.9,
+            "timeout": 3.5,
+            "cutoff_rate": 0.0163265306122449,
+            "mean_latency": 3.2595,
+            "timeout_rate": 0.9075
+          },
+          "ci95": [
+            2.183275,
+            3.37175
+          ],
+          "infeasible_frac": 0.027000000000000024
+        },
+        "latency_at_5pct_cutoff": {
+          "value": 2.17,
+          "policy": {
+            "threshold": 0.73,
+            "action_delay": 1.0,
+            "timeout": 2.5,
+            "cutoff_rate": 0.04897959183673469,
+            "mean_latency": 2.17,
+            "timeout_rate": 0.78
+          },
+          "ci95": [
+            1.6518312500000003,
+            2.4277562500000003
+          ],
+          "infeasible_frac": 0.0
+        },
+        "latency_at_10pct_cutoff": {
+          "value": 1.4594999999999998,
+          "policy": {
+            "threshold": 0.96,
+            "action_delay": 0.9,
+            "timeout": 1.5,
+            "cutoff_rate": 0.09795918367346938,
+            "mean_latency": 1.4594999999999998,
+            "timeout_rate": 0.9325
+          },
+          "ci95": [
+            1.0974374999999996,
+            1.9519812499999998
+          ],
+          "infeasible_frac": 0.0
+        },
+        "cutoff_at_300ms_latency": {
+          "value": 0.6530612244897959,
+          "policy": {
+            "threshold": 0.0,
+            "action_delay": 0.3,
+            "timeout": 1.0,
+            "cutoff_rate": 0.6530612244897959,
+            "mean_latency": 0.29999999999999993,
+            "timeout_rate": 0.0
+          },
+          "ci95": [
+            0.5800755660268935,
+            0.7185243055555556
+          ],
+          "infeasible_frac": 0.0
+        },
+        "cutoff_at_600ms_latency": {
+          "value": 0.39591836734693875,
+          "policy": {
+            "threshold": 0.09,
+            "action_delay": 0.5,
+            "timeout": 1.0,
+            "cutoff_rate": 0.39591836734693875,
+            "mean_latency": 0.5975,
+            "timeout_rate": 0.19499999999999995
+          },
+          "ci95": [
+            0.3103010506465517,
+            0.4612504813246053
+          ],
+          "infeasible_frac": 0.0
+        }
+      },
+      "representative": {
+        "key": "latency_at_5pct_cutoff",
+        "policy": {
+          "threshold": 0.73,
+          "action_delay": 1.0,
+          "timeout": 2.5,
+          "cutoff_rate": 0.04897959183673469,
+          "mean_latency": 2.17,
+          "timeout_rate": 0.78
+        },
+        "p90_latency": {
+          "value": 2.5,
+          "ci95": [
+            2.5,
+            2.5
+          ],
+          "infeasible_frac": 0.0
+        },
+        "turn_cutoff_rate": {
+          "value": 0.0225,
+          "n_turns": 400,
+          "ci95": [
+            0.01,
+            0.0375
+          ],
+          "infeasible_frac": 0.0
+        },
+        "pause_survival": [
+          {
+            "bin": "0.2-0.5s",
+            "n": 116,
+            "survival": 1.0
+          },
+          {
+            "bin": "0.5-1s",
+            "n": 75,
+            "survival": 1.0
+          },
+          {
+            "bin": "1-2s",
+            "n": 37,
+            "survival": 0.8378378378378378
+          },
+          {
+            "bin": "2-5s",
+            "n": 17,
+            "survival": 0.6470588235294117
+          }
+        ],
+        "by_tag": [
+          {
+            "tag": "connective_ending",
+            "n": 40,
+            "cutoff_rate": 0.05
+          },
+          {
+            "tag": "filler",
+            "n": 3,
+            "cutoff_rate": 0.0
+          },
+          {
+            "tag": "final_ending",
+            "n": 74,
+            "cutoff_rate": 0.10810810810810811
+          },
+          {
+            "tag": "other",
+            "n": 128,
+            "cutoff_rate": 0.015625
+          }
+        ]
+      }
+    },
+    "vad_baseline": {
+      "display_name": "VAD baseline",
+      "score_mode": "vad",
+      "score_point_s": null,
+      "binary_scores": false,
+      "headline": {
+        "latency_at_2pct_cutoff": {
+          "value": 3.5,
+          "policy": {
+            "threshold": null,
+            "action_delay": 3.5,
+            "timeout": 3.5,
+            "cutoff_rate": 0.00816326530612245,
+            "mean_latency": 3.5,
+            "timeout_rate": 0.0
+          },
+          "ci95": [
+            2.5,
+            3.5
+          ],
+          "infeasible_frac": 0.027000000000000024
+        },
+        "latency_at_5pct_cutoff": {
+          "value": 2.5,
+          "policy": {
+            "threshold": null,
+            "action_delay": 2.5,
+            "timeout": 2.5,
+            "cutoff_rate": 0.024489795918367346,
+            "mean_latency": 2.5,
+            "timeout_rate": 0.0
+          },
+          "ci95": [
+            2.0,
+            2.5
+          ],
+          "infeasible_frac": 0.0
+        },
+        "latency_at_10pct_cutoff": {
+          "value": 1.5,
+          "policy": {
+            "threshold": null,
+            "action_delay": 1.5,
+            "timeout": 1.5,
+            "cutoff_rate": 0.09387755102040816,
+            "mean_latency": 1.5,
+            "timeout_rate": 0.0
+          },
+          "ci95": [
+            1.5,
+            2.5
+          ],
+          "infeasible_frac": 0.0
+        },
+        "cutoff_at_300ms_latency": {
+          "value": 0.6530612244897959,
+          "policy": {
+            "threshold": null,
+            "action_delay": 0.3,
+            "timeout": 0.3,
+            "cutoff_rate": 0.6530612244897959,
+            "mean_latency": 0.29999999999999993,
+            "timeout_rate": 0.0
+          },
+          "ci95": [
+            0.581009275554658,
+            0.7205256229129207
+          ],
+          "infeasible_frac": 0.0
+        },
+        "cutoff_at_600ms_latency": {
+          "value": 0.4,
+          "policy": {
+            "threshold": null,
+            "action_delay": 0.6,
+            "timeout": 0.6,
+            "cutoff_rate": 0.4,
+            "mean_latency": 0.5999999999999999,
+            "timeout_rate": 0.0
+          },
+          "ci95": [
+            0.32075272669373456,
+            0.47967844252433556
+          ],
+          "infeasible_frac": 0.0
+        }
+      },
+      "representative": {
+        "key": "latency_at_5pct_cutoff",
+        "policy": {
+          "threshold": null,
+          "action_delay": 2.5,
+          "timeout": 2.5,
+          "cutoff_rate": 0.024489795918367346,
+          "mean_latency": 2.5,
+          "timeout_rate": 0.0
+        },
+        "p90_latency": {
+          "value": 2.5,
+          "ci95": [
+            2.5,
+            2.5
+          ],
+          "infeasible_frac": 0.0
+        },
+        "turn_cutoff_rate": {
+          "value": 0.0125,
+          "n_turns": 400,
+          "ci95": [
+            0.0025,
+            0.025
+          ],
+          "infeasible_frac": 0.0
+        },
+        "pause_survival": [
+          {
+            "bin": "0.2-0.5s",
+            "n": 116,
+            "survival": 1.0
+          },
+          {
+            "bin": "0.5-1s",
+            "n": 75,
+            "survival": 1.0
+          },
+          {
+            "bin": "1-2s",
+            "n": 37,
+            "survival": 1.0
+          },
+          {
+            "bin": "2-5s",
+            "n": 17,
+            "survival": 0.6470588235294117
+          }
+        ],
+        "by_tag": [
+          {
+            "tag": "connective_ending",
+            "n": 40,
+            "cutoff_rate": 0.025
+          },
+          {
+            "tag": "filler",
+            "n": 3,
+            "cutoff_rate": 0.0
+          },
+          {
+            "tag": "final_ending",
+            "n": 74,
+            "cutoff_rate": 0.04054054054054054
+          },
+          {
+            "tag": "other",
+            "n": 128,
+            "cutoff_rate": 0.015625
+          }
+        ]
+      }
+    }
+  },
+  "pairs": {
+    "latency_at_2pct_cutoff": {
+      "gemini_live_adapter__gemini_4_live_vad_default_activity_end": {
+        "live_kit_turn_detector_mini_adapter__86671b0895": 0.1925,
+        "smart_turn_audio_adapter__cb4f57229a": 0.144,
+        "smart_turn_ko_adapter__aa26db7dad": 0.0135,
+        "vad_baseline": 0.5
+      },
+      "live_kit_turn_detector_mini_adapter__86671b0895": {
+        "gemini_live_adapter__gemini_4_live_vad_default_activity_end": 0.8075,
+        "smart_turn_audio_adapter__cb4f57229a": 0.3075,
+        "smart_turn_ko_adapter__aa26db7dad": 0.112,
+        "vad_baseline": 0.8075
+      },
+      "smart_turn_audio_adapter__cb4f57229a": {
+        "gemini_live_adapter__gemini_4_live_vad_default_activity_end": 0.856,
+        "live_kit_turn_detector_mini_adapter__86671b0895": 0.6925,
+        "smart_turn_ko_adapter__aa26db7dad": 0.15000000000000002,
+        "vad_baseline": 0.856
+      },
+      "smart_turn_ko_adapter__aa26db7dad": {
+        "gemini_live_adapter__gemini_4_live_vad_default_activity_end": 0.9864999999999999,
+        "live_kit_turn_detector_mini_adapter__86671b0895": 0.888,
+        "smart_turn_audio_adapter__cb4f57229a": 0.85,
+        "vad_baseline": 0.9864999999999999
+      },
+      "vad_baseline": {
+        "gemini_live_adapter__gemini_4_live_vad_default_activity_end": 0.5,
+        "live_kit_turn_detector_mini_adapter__86671b0895": 0.1925,
+        "smart_turn_audio_adapter__cb4f57229a": 0.144,
+        "smart_turn_ko_adapter__aa26db7dad": 0.0135
+      }
+    },
+    "latency_at_5pct_cutoff": {
+      "gemini_live_adapter__gemini_4_live_vad_default_activity_end": {
+        "live_kit_turn_detector_mini_adapter__86671b0895": 0.0425,
+        "smart_turn_audio_adapter__cb4f57229a": 0.045,
+        "smart_turn_ko_adapter__aa26db7dad": 0.0,
+        "vad_baseline": 0.5
+      },
+      "live_kit_turn_detector_mini_adapter__86671b0895": {
+        "gemini_live_adapter__gemini_4_live_vad_default_activity_end": 0.9575,
+        "smart_turn_audio_adapter__cb4f57229a": 0.4925,
+        "smart_turn_ko_adapter__aa26db7dad": 0.332,
+        "vad_baseline": 0.9575
+      },
+      "smart_turn_audio_adapter__cb4f57229a": {
+        "gemini_live_adapter__gemini_4_live_vad_default_activity_end": 0.9550000000000001,
+        "live_kit_turn_detector_mini_adapter__86671b0895": 0.5075,
+        "smart_turn_ko_adapter__aa26db7dad": 0.2415,
+        "vad_baseline": 0.9550000000000001
+      },
+      "smart_turn_ko_adapter__aa26db7dad": {
+        "gemini_live_adapter__gemini_4_live_vad_default_activity_end": 1.0,
+        "live_kit_turn_detector_mini_adapter__86671b0895": 0.668,
+        "smart_turn_audio_adapter__cb4f57229a": 0.7585,
+        "vad_baseline": 1.0
+      },
+      "vad_baseline": {
+        "gemini_live_adapter__gemini_4_live_vad_default_activity_end": 0.5,
+        "live_kit_turn_detector_mini_adapter__86671b0895": 0.0425,
+        "smart_turn_audio_adapter__cb4f57229a": 0.045,
+        "smart_turn_ko_adapter__aa26db7dad": 0.0
+      }
+    },
+    "latency_at_10pct_cutoff": {
+      "gemini_live_adapter__gemini_4_live_vad_default_activity_end": {
+        "live_kit_turn_detector_mini_adapter__86671b0895": 0.095,
+        "smart_turn_audio_adapter__cb4f57229a": 0.13,
+        "smart_turn_ko_adapter__aa26db7dad": 0.079,
+        "vad_baseline": 0.5565
+      },
+      "live_kit_turn_detector_mini_adapter__86671b0895": {
+        "gemini_live_adapter__gemini_4_live_vad_default_activity_end": 0.905,
+        "smart_turn_audio_adapter__cb4f57229a": 0.5285,
+        "smart_turn_ko_adapter__aa26db7dad": 0.423,
+        "vad_baseline": 0.994
+      },
+      "smart_turn_audio_adapter__cb4f57229a": {
+        "gemini_live_adapter__gemini_4_live_vad_default_activity_end": 0.87,
+        "live_kit_turn_detector_mini_adapter__86671b0895": 0.4715,
+        "smart_turn_ko_adapter__aa26db7dad": 0.3385,
+        "vad_baseline": 0.9610000000000001
+      },
+      "smart_turn_ko_adapter__aa26db7dad": {
+        "gemini_live_adapter__gemini_4_live_vad_default_activity_end": 0.921,
+        "live_kit_turn_detector_mini_adapter__86671b0895": 0.577,
+        "smart_turn_audio_adapter__cb4f57229a": 0.6615,
+        "vad_baseline": 1.0
+      },
+      "vad_baseline": {
+        "gemini_live_adapter__gemini_4_live_vad_default_activity_end": 0.4435,
+        "live_kit_turn_detector_mini_adapter__86671b0895": 0.006,
+        "smart_turn_audio_adapter__cb4f57229a": 0.039,
+        "smart_turn_ko_adapter__aa26db7dad": 0.0
+      }
+    },
+    "cutoff_at_300ms_latency": {
+      "gemini_live_adapter__gemini_4_live_vad_default_activity_end": {
+        "live_kit_turn_detector_mini_adapter__86671b0895": 0.0,
+        "smart_turn_audio_adapter__cb4f57229a": 0.0,
+        "smart_turn_ko_adapter__aa26db7dad": 0.0,
+        "vad_baseline": 0.0
+      },
+      "live_kit_turn_detector_mini_adapter__86671b0895": {
+        "gemini_live_adapter__gemini_4_live_vad_default_activity_end": 1.0,
+        "smart_turn_audio_adapter__cb4f57229a": 0.8955,
+        "smart_turn_ko_adapter__aa26db7dad": 0.926,
+        "vad_baseline": 0.9620000000000001
+      },
+      "smart_turn_audio_adapter__cb4f57229a": {
+        "gemini_live_adapter__gemini_4_live_vad_default_activity_end": 1.0,
+        "live_kit_turn_detector_mini_adapter__86671b0895": 0.10450000000000001,
+        "smart_turn_ko_adapter__aa26db7dad": 0.5445,
+        "vad_baseline": 0.575
+      },
+      "smart_turn_ko_adapter__aa26db7dad": {
+        "gemini_live_adapter__gemini_4_live_vad_default_activity_end": 1.0,
+        "live_kit_turn_detector_mini_adapter__86671b0895": 0.07400000000000001,
+        "smart_turn_audio_adapter__cb4f57229a": 0.45549999999999996,
+        "vad_baseline": 0.544
+      },
+      "vad_baseline": {
+        "gemini_live_adapter__gemini_4_live_vad_default_activity_end": 1.0,
+        "live_kit_turn_detector_mini_adapter__86671b0895": 0.038,
+        "smart_turn_audio_adapter__cb4f57229a": 0.425,
+        "smart_turn_ko_adapter__aa26db7dad": 0.456
+      }
+    },
+    "cutoff_at_600ms_latency": {
+      "gemini_live_adapter__gemini_4_live_vad_default_activity_end": {
+        "live_kit_turn_detector_mini_adapter__86671b0895": 0.0,
+        "smart_turn_audio_adapter__cb4f57229a": 0.0,
+        "smart_turn_ko_adapter__aa26db7dad": 0.0,
+        "vad_baseline": 0.0
+      },
+      "live_kit_turn_detector_mini_adapter__86671b0895": {
+        "gemini_live_adapter__gemini_4_live_vad_default_activity_end": 1.0,
+        "smart_turn_audio_adapter__cb4f57229a": 0.815,
+        "smart_turn_ko_adapter__aa26db7dad": 0.7645,
+        "vad_baseline": 0.9575
+      },
+      "smart_turn_audio_adapter__cb4f57229a": {
+        "gemini_live_adapter__gemini_4_live_vad_default_activity_end": 1.0,
+        "live_kit_turn_detector_mini_adapter__86671b0895": 0.185,
+        "smart_turn_ko_adapter__aa26db7dad": 0.445,
+        "vad_baseline": 0.7495
+      },
+      "smart_turn_ko_adapter__aa26db7dad": {
+        "gemini_live_adapter__gemini_4_live_vad_default_activity_end": 1.0,
+        "live_kit_turn_detector_mini_adapter__86671b0895": 0.23550000000000001,
+        "smart_turn_audio_adapter__cb4f57229a": 0.5549999999999999,
+        "vad_baseline": 0.7815
+      },
+      "vad_baseline": {
+        "gemini_live_adapter__gemini_4_live_vad_default_activity_end": 1.0,
+        "live_kit_turn_detector_mini_adapter__86671b0895": 0.0425,
+        "smart_turn_audio_adapter__cb4f57229a": 0.2505,
+        "smart_turn_ko_adapter__aa26db7dad": 0.2185
+      }
+    }
+  }
+}

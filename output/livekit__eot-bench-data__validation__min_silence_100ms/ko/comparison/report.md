@@ -12,6 +12,7 @@
 | --- | --- | --- |
 | LiveKit Turn Detector v1.1 | **5.5%** | **1.8%** |
 | LiveKit Turn Detector v1.1-mini | 8.6% | 3.4% |
+| Smart Turn KO v4 (fine-tuned) | 21.5% | 8.4% |
 | Inworld SAVA | 22.8% | 8.4% |
 | ultraVAD | 33.8% | 12.0% |
 | SmartTurn v3.2 | 30.1% | 9.7% |
@@ -19,6 +20,7 @@
 | VAP (silent agent) | 43.5% | 11.8% |
 | OpenAI GPT Realtime 2 | - | - |
 | Gradium | 58.6% | 15.2% |
+| Gemini Live | - | - |
 | VAD baseline | 58.6% | 15.2% |
 
 ## Best Latency at Cutoff Budget
@@ -29,6 +31,7 @@
 | --- | --- | --- |
 | LiveKit Turn Detector v1.1 | **324 ms** | **234 ms** |
 | LiveKit Turn Detector v1.1-mini | 410 ms | 285 ms |
+| Smart Turn KO v4 (fine-tuned) | 691 ms | 534 ms |
 | Inworld SAVA | 710 ms | 572 ms |
 | ultraVAD | 731 ms | 636 ms |
 | SmartTurn v3.2 | 734 ms | 586 ms |
@@ -36,6 +39,7 @@
 | VAP (silent agent) | 800 ms | 642 ms |
 | OpenAI GPT Realtime 2 | 824 ms | 668 ms |
 | Gradium | 830 ms | 685 ms |
+| Gemini Live | 939 ms | 939 ms |
 | VAD baseline | 900 ms | 700 ms |
 
 ## Operating Points
@@ -44,6 +48,7 @@
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Cutoff | 5.0% | LiveKit Turn Detector v1.1 | 0.324 | 4.7% | 90.5% | 0.740 | 0.200 | 1.500 |
 | Cutoff | 5.0% | LiveKit Turn Detector v1.1-mini | 0.410 | 5.0% | 83.8% | 0.570 | 0.200 | 1.500 |
+| Cutoff | 5.0% | Smart Turn KO v4 (fine-tuned) | 0.691 | 5.0% | 89.9% | 0.250 | 0.600 | 1.500 |
 | Cutoff | 5.0% | Inworld SAVA | 0.710 | 5.0% | 96.6% | 0.450 | 0.700 | 1.000 |
 | Cutoff | 5.0% | ultraVAD | 0.731 | 4.7% | 89.7% | 0.130 | 0.700 | 1.000 |
 | Cutoff | 5.0% | SmartTurn v3.2 | 0.734 | 5.0% | 88.6% | 0.040 | 0.700 | 1.000 |
@@ -51,8 +56,10 @@
 | Cutoff | 5.0% | VAP (silent agent) | 0.800 | 5.0% | 75.6% | 0.110 | 0.700 | 1.000 |
 | Cutoff | 5.0% | OpenAI GPT Realtime 2 | 0.824 | 4.5% | 87.5% | 0.990 | 0.700 | 1.500 |
 | Cutoff | 5.0% | Gradium | 0.830 | 5.0% | 85.7% | 0.190 | 0.800 | 1.000 |
+| Cutoff | 5.0% | Gemini Live | 0.939 | 3.4% | 63.7% | 0.990 | 0.200 | 1.000 |
 | Cutoff | 10.0% | LiveKit Turn Detector v1.1 | 0.234 | 9.4% | 95.8% | 0.460 | 0.200 | 1.000 |
 | Cutoff | 10.0% | LiveKit Turn Detector v1.1-mini | 0.285 | 9.7% | 89.4% | 0.500 | 0.200 | 1.000 |
+| Cutoff | 10.0% | Smart Turn KO v4 (fine-tuned) | 0.534 | 9.9% | 66.6% | 0.580 | 0.300 | 1.000 |
 | Cutoff | 10.0% | Inworld SAVA | 0.572 | 9.7% | 85.7% | 0.860 | 0.500 | 1.000 |
 | Cutoff | 10.0% | ultraVAD | 0.636 | 9.4% | 91.0% | 0.090 | 0.600 | 1.000 |
 | Cutoff | 10.0% | SmartTurn v3.2 | 0.586 | 9.9% | 82.8% | 0.250 | 0.500 | 1.000 |
@@ -60,8 +67,10 @@
 | Cutoff | 10.0% | VAP (silent agent) | 0.642 | 9.9% | 93.6% | 0.050 | 0.600 | 1.000 |
 | Cutoff | 10.0% | OpenAI GPT Realtime 2 | 0.668 | 8.9% | 87.0% | 0.990 | 0.200 | 1.000 |
 | Cutoff | 10.0% | Gradium | 0.685 | 9.9% | 85.1% | 0.200 | 0.600 | 1.000 |
+| Cutoff | 10.0% | Gemini Live | 0.939 | 3.4% | 63.7% | 0.990 | 0.200 | 1.000 |
 | Latency | 300ms | LiveKit Turn Detector v1.1 | 0.300 | 5.5% | 92.3% | 0.640 | 0.200 | 1.500 |
 | Latency | 300ms | LiveKit Turn Detector v1.1-mini | 0.295 | 8.6% | 88.1% | 0.520 | 0.200 | 1.000 |
+| Latency | 300ms | Smart Turn KO v4 (fine-tuned) | 0.298 | 21.5% | 87.8% | 0.280 | 0.200 | 1.000 |
 | Latency | 300ms | Inworld SAVA | 0.287 | 22.8% | 89.4% | 0.800 | 0.200 | 1.000 |
 | Latency | 300ms | ultraVAD | 0.298 | 33.8% | 87.8% | 0.160 | 0.200 | 1.000 |
 | Latency | 300ms | SmartTurn v3.2 | 0.298 | 30.1% | 87.8% | 0.060 | 0.200 | 1.000 |
@@ -69,8 +78,10 @@
 | Latency | 300ms | VAP (silent agent) | 0.261 | 43.5% | 98.1% | 0.030 | 0.200 | 1.000 |
 | Latency | 300ms | OpenAI GPT Realtime 2 | - | - | - | - | - | - |
 | Latency | 300ms | Gradium | 0.300 | 58.6% | 100.0% | 0.000 | 0.300 | 1.000 |
+| Latency | 300ms | Gemini Live | - | - | - | - | - | - |
 | Latency | 600ms | LiveKit Turn Detector v1.1 | 0.580 | 1.8% | 87.3% | 0.830 | 0.300 | 2.500 |
 | Latency | 600ms | LiveKit Turn Detector v1.1-mini | 0.597 | 3.4% | 69.5% | 0.690 | 0.200 | 1.500 |
+| Latency | 600ms | Smart Turn KO v4 (fine-tuned) | 0.597 | 8.4% | 57.6% | 0.700 | 0.300 | 1.000 |
 | Latency | 600ms | Inworld SAVA | 0.579 | 8.4% | 84.6% | 0.880 | 0.500 | 1.000 |
 | Latency | 600ms | ultraVAD | 0.595 | 12.0% | 80.9% | 0.230 | 0.500 | 1.000 |
 | Latency | 600ms | SmartTurn v3.2 | 0.598 | 9.7% | 80.4% | 0.470 | 0.500 | 1.000 |
@@ -78,3 +89,4 @@
 | Latency | 600ms | VAP (silent agent) | 0.587 | 11.8% | 82.5% | 0.090 | 0.300 | 1.000 |
 | Latency | 600ms | OpenAI GPT Realtime 2 | - | - | - | - | - | - |
 | Latency | 600ms | Gradium | 0.600 | 15.2% | 100.0% | 0.000 | 0.600 | 1.000 |
+| Latency | 600ms | Gemini Live | - | - | - | - | - | - |

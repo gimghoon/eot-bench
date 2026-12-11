@@ -1,0 +1,43 @@
+{
+  "harness_version": "0.1.0",
+  "span_set_id": "ede3e29a6f46",
+  "model_run_id": "smart_turn_ko_adapter__aa26db7dad",
+  "dataset": {
+    "path": "gimghoon/ko-eot-bench-test",
+    "split": "test",
+    "min_silence_span": 0.1,
+    "language": "ko"
+  },
+  "load_dataset": {
+    "path": "gimghoon/ko-eot-bench-test",
+    "name": "ko",
+    "split": "test"
+  },
+  "model": {
+    "adapter": "eot_harness.smart_turn_ko_adapter:SmartTurnKoAdapter",
+    "adapter_id": "gimghoon/smart-turn-ko-v4-smart-turn-ko-v4",
+    "inference_interval": 0.1,
+    "transcript_lag": 0.5,
+    "display_name": "Smart Turn KO v4 (fine-tuned)",
+    "score_point": 0.2
+  },
+  "runtime": {
+    "batch_size": 64
+  },
+  "path": "gimghoon/ko-eot-bench-test",
+  "name": "ko",
+  "repo_id": "gimghoon/ko-eot-bench-test",
+  "subset": "ko",
+  "split": "test",
+  "language": "ko",
+  "min_silence_span": 0.1,
+  "adapter_id": "gimghoon/smart-turn-ko-v4-smart-turn-ko-v4",
+  "adapter": "eot_harness.smart_turn_ko_adapter:SmartTurnKoAdapter",
+  "batch_size": 64,
+  "inference_interval": 0.1,
+  "transcript_lag": 0.5,
+  "n_rows": 12264,
+  "n_spans": 663,
+  "display_name": "Smart Turn KO v4 (fine-tuned)",
+  "score_point": 0.2
+}

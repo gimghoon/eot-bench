@@ -1,0 +1,42 @@
+{
+  "harness_version": "0.1.0",
+  "span_set_id": "ede3e29a6f46",
+  "model_run_id": "gemini_live_adapter__gemini_4_live_vad_default_activity_end",
+  "dataset": {
+    "path": "gimghoon/ko-eot-bench-test",
+    "split": "test",
+    "min_silence_span": 0.1,
+    "language": "ko"
+  },
+  "load_dataset": {
+    "path": "gimghoon/ko-eot-bench-test",
+    "name": "ko",
+    "split": "test"
+  },
+  "path": "gimghoon/ko-eot-bench-test",
+  "name": "ko",
+  "repo_id": "gimghoon/ko-eot-bench-test",
+  "subset": "ko",
+  "split": "test",
+  "language": "ko",
+  "min_silence_span": 0.1,
+  "adapter_id": "google/gemini-live/gemini-4-live_vad_default_activity_end",
+  "adapter": "eot_harness.gemini_live_adapter:GeminiLiveAdapter",
+  "streaming": true,
+  "inference_interval": 0.1,
+  "concurrency": 3,
+  "n_dataset_rows": 400,
+  "n_scored_turns": 400,
+  "n_skipped_turns": 0,
+  "n_rows": 12264,
+  "n_spans": 663,
+  "n_event_rows": 1701,
+  "total_audio_sec": 2663.945812500003,
+  "wall_clock_sec": 1848.5830729170702,
+  "audio_x_realtime": 1.441074437783468,
+  "skip_errors": false,
+  "model": "gemini-4-live",
+  "chunk_ms": 40,
+  "post_audio_wait_s": 5.0,
+  "display_name": "Gemini Live"
+}

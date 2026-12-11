@@ -1,0 +1,11 @@
+{
+  "harness_version": "0.1.0",
+  "span_set_id": "ede3e29a6f46",
+  "dataset": {
+    "path": "gimghoon/ko-eot-bench-test",
+    "split": "test",
+    "min_silence_span": 0.1,
+    "language": "ko"
+  },
+  "n_spans": 663
+}
