@@ -12,9 +12,20 @@ HARNESS=${HARNESS:-.venv/bin/eot-harness}
 for A in \
   eot_harness.smart_turn_adapter:SmartTurnAudioAdapter \
   eot_harness.smart_turn_ko_adapter:SmartTurnKoAdapter \
+  eot_harness.smart_turn_ko_adapter:SmartTurnKoStep690Adapter \
   eot_harness.livekit_turn_detector_mini_adapter:LiveKitTurnDetectorMiniAdapter; do
   $HARNESS predict --path "$DS" --name ko --split test --adapter "$A" --batch-size 64 --output-dir "$OUT"
 done
+# VAP: pip install -e ".[vap]" (or the vap package with --no-deps); batch size 1 as in the README
+if $PY -c "import vap" 2>/dev/null; then
+  $HARNESS predict --path "$DS" --name ko --split test --adapter eot_harness.vap_adapter:VAPAdapter --batch-size 1 --output-dir "$OUT"
+fi
+# Inworld SAVA: pip install inworld-sava==1.0.0 (streaming adapter, runs on CPU)
+if $PY -c "import inworld.sava" 2>/dev/null; then
+  $HARNESS predict-streaming --path "$DS" --name ko --split test --adapter eot_harness.inworld_sava_adapter:InworldSavaAdapter --output-dir "$OUT"
+fi
+# ultraVAD needs a GPU with ~17 GB (8B text model in fp16) and transformers==4.57.6 accelerate==1.12.0 peft:
+#   $HARNESS predict --path "$DS" --name ko --split test --adapter eot_harness.ultravad_adapter:UltraVADAdapter --batch-size 1 --output-dir "$OUT"
 # LiveKit Turn Detector v1.1 runs only in LiveKit's cloud (needs LIVEKIT_API_KEY / LIVEKIT_API_SECRET)
 if [ -n "${LIVEKIT_API_KEY:-}" ]; then
   $HARNESS predict-streaming --path "$DS" --name ko --split test \

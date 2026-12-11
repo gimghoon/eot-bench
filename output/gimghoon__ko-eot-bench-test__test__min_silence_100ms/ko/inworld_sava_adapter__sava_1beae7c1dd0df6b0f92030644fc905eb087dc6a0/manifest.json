@@ -1,0 +1,39 @@
+{
+  "harness_version": "0.1.0",
+  "span_set_id": "ede3e29a6f46",
+  "model_run_id": "inworld_sava_adapter__sava_1beae7c1dd0df6b0f92030644fc905eb087dc6a0",
+  "dataset": {
+    "path": "gimghoon/ko-eot-bench-test",
+    "split": "test",
+    "min_silence_span": 0.1,
+    "language": "ko"
+  },
+  "load_dataset": {
+    "path": "gimghoon/ko-eot-bench-test",
+    "name": "ko",
+    "split": "test"
+  },
+  "path": "gimghoon/ko-eot-bench-test",
+  "name": "ko",
+  "repo_id": "gimghoon/ko-eot-bench-test",
+  "subset": "ko",
+  "split": "test",
+  "language": "ko",
+  "min_silence_span": 0.1,
+  "adapter_id": "inworld/sava-1beae7c1dd0df6b0f92030644fc905eb087dc6a0",
+  "adapter": "eot_harness.inworld_sava_adapter:InworldSavaAdapter",
+  "streaming": true,
+  "inference_interval": 0.1,
+  "concurrency": 1,
+  "n_dataset_rows": 400,
+  "n_scored_turns": 400,
+  "n_skipped_turns": 0,
+  "n_rows": 12264,
+  "n_spans": 663,
+  "n_event_rows": 66403,
+  "total_audio_sec": 2663.945812500003,
+  "wall_clock_sec": 57.30263154092245,
+  "audio_x_realtime": 46.48906587470693,
+  "skip_errors": false,
+  "display_name": "Inworld SAVA"
+}

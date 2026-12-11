@@ -6,6 +6,8 @@
 
 | 모델 | Lat@2% (ms) | Lat@5% (ms) | Lat@10% (ms) | FCR@300ms | FCR@600ms |
 | --- | --- | --- | --- | --- | --- |
+| Inworld SAVA | 2965 [1932, 3278] (불가 3%) | 1900 [1536, 2356] | 1394 [1136, 1822] | 62.4% [54.4%, 68.2%] | 37.6% [29.4%, 44.3%] |
+| VAP (silent agent) | 2735 [2101, 2910] (불가 3%) | 2091 [1721, 2280] | 1448 [1202, 1854] | 65.3% [57.8%, 71.9%] | 38.8% [31.3%, 45.9%] |
 | LiveKit Turn Detector v1.1-mini | 3441 [2242, 3500] (불가 3%) | 2148 [1707, 2500] | 1482 [1111, 2000] | 64.5% [56.9%, 70.9%] | 38.8% [30.5%, 45.7%] |
 | Smart Turn KO v4 (fine-tuned) | 3260 [2183, 3372] (불가 3%) | 2170 [1652, 2428] | 1459 [1097, 1952] | 65.3% [58.0%, 71.9%] | 39.6% [31.0%, 46.1%] |
 | Smart Turn KO v4 step 690 (rule pick) | 3298 [2238, 3500] (불가 3%) | 2292 [1695, 2500] | 1454 [1080, 1884] | 65.3% [58.1%, 71.9%] | 40.0% [31.6%, 45.8%] |
@@ -17,6 +19,8 @@
 
 | 모델 | 기준값 | 최소 대기 | 최대 대기 | p90 지연 (ms) | 말차례 단위 끊음 |
 | --- | --- | --- | --- | --- | --- |
+| Inworld SAVA | 0.95 | 1.0s | 2.5s | 2500 [2500, 2500] | 2.8% [1.2%, 4.5%] |
+| VAP (silent agent) | 0.20 | 1.0s | 2.5s | 2500 [2500, 2500] | 2.8% [1.2%, 4.5%] |
 | LiveKit Turn Detector v1.1-mini | 0.66 | 1.0s | 2.5s | 2500 [2500, 2500] | 2.5% [1.2%, 4.0%] |
 | Smart Turn KO v4 (fine-tuned) | 0.73 | 1.0s | 2.5s | 2500 [2500, 2500] | 2.2% [1.0%, 3.8%] |
 | Smart Turn KO v4 step 690 (rule pick) | 0.89 | 0.8s | 2.5s | 2500 [2500, 2500] | 2.2% [0.8%, 3.8%] |
@@ -28,6 +32,8 @@
 
 | 모델 | 0.2-0.5s (n=116) | 0.5-1s (n=75) | 1-2s (n=37) | 2-5s (n=17) |
 | --- | --- | --- | --- | --- |
+| Inworld SAVA | 100.0% | 100.0% | 91.9% | 47.1% |
+| VAP (silent agent) | 100.0% | 100.0% | 86.5% | 58.8% |
 | LiveKit Turn Detector v1.1-mini | 100.0% | 100.0% | 86.5% | 58.8% |
 | Smart Turn KO v4 (fine-tuned) | 100.0% | 100.0% | 83.8% | 64.7% |
 | Smart Turn KO v4 step 690 (rule pick) | 100.0% | 98.7% | 86.5% | 64.7% |
@@ -39,6 +45,8 @@
 
 | 모델 | connective_ending (n=40) | filler (n=3) | final_ending (n=74) | other (n=128) |
 | --- | --- | --- | --- | --- |
+| Inworld SAVA | 5.0% | 0.0% | 8.1% | 3.1% |
+| VAP (silent agent) | 2.5% | 0.0% | 8.1% | 3.9% |
 | LiveKit Turn Detector v1.1-mini | 2.5% | 0.0% | 10.8% | 2.3% |
 | Smart Turn KO v4 (fine-tuned) | 5.0% | 0.0% | 10.8% | 1.6% |
 | Smart Turn KO v4 step 690 (rule pick) | 7.5% | 0.0% | 9.5% | 1.6% |
@@ -60,11 +68,13 @@
 
 95% 이상 또는 5% 이하가 아니면 차이가 불확실하다.
 
-| | LiveKit Turn Detector v1.1-mini | Smart Turn KO v4 (fine-tuned) | Smart Turn KO v4 step 690 (rule pick) | SmartTurn v3.2 | Gemini Live | VAD baseline |
-| --- | --- | --- | --- | --- | --- | --- |
-| LiveKit Turn Detector v1.1-mini |  | 33% | 40% | 49% | 96% | 96% |
-| Smart Turn KO v4 (fine-tuned) | 67% |  | 58% | 76% | 100% | 100% |
-| Smart Turn KO v4 step 690 (rule pick) | 60% | 42% |  | 76% | 97% | 97% |
-| SmartTurn v3.2 | 51% | 24% | 24% |  | 96% | 96% |
-| Gemini Live | 4% | 0% | 3% | 4% |  | 50% |
-| VAD baseline | 4% | 0% | 3% | 4% | 50% |  |
+| | Inworld SAVA | VAP (silent agent) | LiveKit Turn Detector v1.1-mini | Smart Turn KO v4 (fine-tuned) | Smart Turn KO v4 step 690 (rule pick) | SmartTurn v3.2 | Gemini Live | VAD baseline |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| Inworld SAVA |  | 77% | 94% | 96% | 94% | 97% | 100% | 100% |
+| VAP (silent agent) | 23% |  | 83% | 80% | 81% | 87% | 100% | 100% |
+| LiveKit Turn Detector v1.1-mini | 6% | 17% |  | 33% | 40% | 49% | 96% | 96% |
+| Smart Turn KO v4 (fine-tuned) | 4% | 20% | 67% |  | 58% | 76% | 100% | 100% |
+| Smart Turn KO v4 step 690 (rule pick) | 6% | 19% | 60% | 42% |  | 76% | 97% | 97% |
+| SmartTurn v3.2 | 3% | 13% | 51% | 24% | 24% |  | 96% | 96% |
+| Gemini Live | 0% | 0% | 4% | 0% | 3% | 4% |  | 50% |
+| VAD baseline | 0% | 0% | 4% | 0% | 3% | 4% | 50% |  |
